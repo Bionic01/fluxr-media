@@ -1,0 +1,619 @@
+1
+00:00:00,400 --> 00:00:03,600
+Johannesburg. A Friday
+evening in December.
+
+2
+00:00:04,240 --> 00:00:09,440
+Tafara is in the queue at a supermarket
+till, with a fifty rand note in his hand.
+
+3
+00:00:09,840 --> 00:00:13,120
+Almost a thousand
+kilometres north, in Harare,
+
+4
+00:00:13,200 --> 00:00:15,440
+his mother's phone has run out of airtime.
+
+5
+00:00:16,080 --> 00:00:20,640
+He pays. The till prints a small
+slip with a long number on it.
+
+6
+00:00:21,200 --> 00:00:23,200
+He dials a code on his phone.
+
+7
+00:00:23,520 --> 00:00:27,280
+And before he's even out of the
+shop, his mother's phone buzzes.
+
+8
+00:00:27,840 --> 00:00:29,680
+Airtime, from Johannesburg.
+
+9
+00:00:30,640 --> 00:00:35,280
+So how did fifty rand cross a border
+faster than the queue at the till?
+
+10
+00:00:36,080 --> 00:00:37,200
+Here's the short answer.
+
+11
+00:00:37,760 --> 00:00:40,480
+It never crosses as money at all.
+
+12
+00:00:40,800 --> 00:00:44,800
+It travels as messages: a number, a code,
+
+13
+00:00:44,920 --> 00:00:49,840
+and five hand-offs between
+computers that each have to say yes.
+
+14
+00:00:49,920 --> 00:00:53,200
+By the end of this video,
+you'll know every one of them,
+
+15
+00:00:53,440 --> 00:00:57,280
+and the one mistake no
+computer can catch for you.
+
+16
+00:00:57,360 --> 00:00:59,600
+Tafara is not unusual.
+
+17
+00:00:59,680 --> 00:01:05,280
+South Africa's 2022 census counted just
+over one million people born in Zimbabwe
+
+18
+00:01:05,360 --> 00:01:07,520
+living here. Last year,
+
+19
+00:01:07,600 --> 00:01:12,320
+Zimbabweans abroad sent home two
+point four five billion US dollars,
+
+20
+00:01:12,520 --> 00:01:15,200
+according to Zimbabwe's central bank data.
+
+21
+00:01:15,400 --> 00:01:18,760
+About seven hundred million
+of it came from South Africa.
+
+22
+00:01:19,200 --> 00:01:24,160
+This year, Zimbabwe's finance minister
+expects more than three point two billion.
+
+23
+00:01:25,120 --> 00:01:28,200
+Some of that support
+doesn't go as cash at all.
+
+24
+00:01:28,480 --> 00:01:33,360
+It goes as airtime and data:
+the simplest way to say, call me.
+
+25
+00:01:34,240 --> 00:01:38,480
+This is also the road our own
+service, Fluxr, runs on.
+
+26
+00:01:38,560 --> 00:01:42,240
+So let's follow Tafara's
+fifty rand, stop by stop.
+
+27
+00:01:43,120 --> 00:01:48,720
+Stop one: the till. Tafara
+hands over his fifty rand note.
+
+28
+00:01:48,800 --> 00:01:52,480
+The cashier asks the voucher
+company for a fifty rand voucher,
+
+29
+00:01:52,560 --> 00:01:57,840
+and gets back a PIN: a long number
+that didn't exist a second ago.
+
+30
+00:01:57,920 --> 00:02:03,200
+The till prints it. At this moment,
+nothing has left South Africa.
+
+31
+00:02:03,240 --> 00:02:05,600
+Tafara's cash is in the shop's drawer,
+
+32
+00:02:05,680 --> 00:02:08,960
+and the shop passes it on
+to the voucher company.
+
+33
+00:02:09,040 --> 00:02:11,760
+What Tafara holds is a promise.
+
+34
+00:02:11,840 --> 00:02:16,080
+A number worth exactly
+fifty rand, that works once.
+
+35
+00:02:16,480 --> 00:02:18,080
+That's why the slip matters.
+
+36
+00:02:18,640 --> 00:02:21,120
+Anyone who sees that PIN can spend it.
+
+37
+00:02:21,360 --> 00:02:25,440
+Treat it like cash. Stop two: the code.
+
+38
+00:02:26,320 --> 00:02:28,720
+Outside, Tafara takes out his phone.
+
+39
+00:02:29,280 --> 00:02:30,880
+No app. No data.
+
+40
+00:02:31,520 --> 00:02:34,320
+He dials star one three zero,
+
+41
+00:02:34,520 --> 00:02:39,720
+star three one zero two six,
+star, his voucher PIN, hash.
+
+42
+00:02:39,920 --> 00:02:41,200
+And presses call.
+
+43
+00:02:41,920 --> 00:02:46,720
+That's USSD. It's the same kind
+of code as a balance check.
+
+44
+00:02:47,280 --> 00:02:48,960
+It doesn't use the internet.
+
+45
+00:02:49,200 --> 00:02:54,080
+It travels on the network's own
+signalling, the part that sets up calls,
+
+46
+00:02:54,160 --> 00:02:58,480
+so it works on any phone,
+even one with no data at all.
+
+47
+00:02:58,880 --> 00:03:02,240
+And unlike an SMS,
+which can wait in a queue,
+
+48
+00:03:02,320 --> 00:03:04,960
+USSD is a live session.
+
+49
+00:03:05,040 --> 00:03:08,000
+A conversation between
+his phone and a computer,
+
+50
+00:03:08,080 --> 00:03:10,400
+usually open for two minutes at most.
+
+51
+00:03:10,480 --> 00:03:14,800
+His network in South Africa sees
+that the code belongs to a service,
+
+52
+00:03:14,880 --> 00:03:17,760
+and hands the session to
+that service's computer.
+
+53
+00:03:18,651 --> 00:03:20,571
+Stop three: the check.
+
+54
+00:03:21,291 --> 00:03:24,091
+Now the first computer has to say yes.
+
+55
+00:03:24,411 --> 00:03:28,411
+The service asks the voucher
+company: is this PIN real?
+
+56
+00:03:28,491 --> 00:03:31,091
+Has it been used? What is it worth?
+
+57
+00:03:31,451 --> 00:03:35,291
+If the answer is yes,
+the voucher is marked as spent.
+
+58
+00:03:35,611 --> 00:03:40,211
+That one step is what stops
+the same slip being used twice.
+
+59
+00:03:40,651 --> 00:03:43,691
+Then a menu appears on Tafara's screen.
+
+60
+00:03:44,011 --> 00:03:45,371
+Send to which number?
+
+61
+00:03:46,011 --> 00:03:50,491
+He types his mother's number, with
+Zimbabwe's country code, two six three,
+
+62
+00:03:50,571 --> 00:03:52,411
+and drops the first zero.
+
+63
+00:03:52,731 --> 00:03:54,091
+Remember that number.
+
+64
+00:03:54,331 --> 00:03:58,371
+It's the one part of this journey
+no computer can check for him.
+
+65
+00:03:58,811 --> 00:04:01,171
+Stop four: the border.
+
+66
+00:04:01,611 --> 00:04:05,531
+Until now, everything has
+happened inside South Africa.
+
+67
+00:04:05,611 --> 00:04:10,651
+Now fifty rand has to become
+airtime on a network in Zimbabwe.
+
+68
+00:04:10,731 --> 00:04:15,451
+No truck. No bus. No bank
+transfer for this one top-up.
+
+69
+00:04:15,731 --> 00:04:18,731
+Instead, the order goes
+to a top-up network:
+
+70
+00:04:18,971 --> 00:04:23,211
+companies whose whole business is having
+live links into the recharge systems of
+
+71
+00:04:23,291 --> 00:04:25,851
+mobile networks in other countries.
+
+72
+00:04:25,931 --> 00:04:28,491
+The order is short. This number.
+
+73
+00:04:28,571 --> 00:04:31,531
+This network. This much airtime.
+
+74
+00:04:31,611 --> 00:04:33,531
+Stop five: Harare.
+
+75
+00:04:34,251 --> 00:04:36,571
+On the other side is the mobile network.
+
+76
+00:04:37,051 --> 00:04:39,531
+In Zimbabwe, that's mostly Econet,
+
+77
+00:04:39,611 --> 00:04:43,771
+with more than twelve million of the
+country's sixteen point eight million active
+
+78
+00:04:43,931 --> 00:04:46,891
+mobile lines at the end of 2025.
+
+79
+00:04:46,971 --> 00:04:49,051
+Then NetOne, and Telecel.
+
+80
+00:04:49,691 --> 00:04:53,211
+Every prepaid phone has a
+balance, kept by its network.
+
+81
+00:04:53,771 --> 00:04:58,571
+The order arrives. The network checks
+that the number is real and active,
+
+82
+00:04:58,651 --> 00:05:01,691
+adds the airtime to the balance,
+and lets the phone know.
+
+83
+00:05:02,251 --> 00:05:03,851
+His mother's phone buzzes.
+
+84
+00:05:04,411 --> 00:05:10,251
+From a till in Johannesburg to a phone
+in Harare: five stops, two countries,
+
+85
+00:05:10,331 --> 00:05:12,731
+and not one banknote crossing the border.
+
+86
+00:05:13,371 --> 00:05:15,571
+But remember the number Tafara typed?
+
+87
+00:05:15,851 --> 00:05:18,971
+We'll find out what happens
+when it's wrong, in a moment.
+
+88
+00:05:19,211 --> 00:05:21,451
+But first, a quick word from us.
+
+89
+00:05:21,771 --> 00:05:25,171
+In South Africa, like Tafara,
+with family back home?
+
+90
+00:05:25,451 --> 00:05:27,371
+This is the road Fluxr built.
+
+91
+00:05:27,851 --> 00:05:31,691
+Buy a 1Voucher, OTT Voucher, Blu Voucher,
+
+92
+00:05:31,851 --> 00:05:35,531
+FNB Voucher or For All
+Voucher at your local store.
+
+93
+00:05:35,931 --> 00:05:38,211
+Then there are two ways to use it.
+
+94
+00:05:38,491 --> 00:05:43,771
+One: on any phone, with no data,
+dial star one three zero,
+
+95
+00:05:43,931 --> 00:05:48,771
+star three one zero two six,
+star, your voucher PIN, hash.
+
+96
+00:05:49,051 --> 00:05:51,771
+Send airtime and data to family back home,
+
+97
+00:05:51,851 --> 00:05:55,211
+or top up your own phone
+here in South Africa.
+
+98
+00:05:55,371 --> 00:05:59,371
+Two: redeem your voucher in the
+Fluxr app as wallet credit.
+
+99
+00:05:59,451 --> 00:06:04,971
+Then buy airtime and data, here or back
+home, pay for electricity and bills,
+
+100
+00:06:05,051 --> 00:06:08,771
+and use Call Home, where you
+only pay once they answer.
+
+101
+00:06:09,051 --> 00:06:11,131
+Get Fluxr on Google Play.
+
+102
+00:06:12,085 --> 00:06:13,765
+Now, back to that number.
+
+103
+00:06:14,245 --> 00:06:17,285
+Every computer on this
+road checks something.
+
+104
+00:06:17,325 --> 00:06:19,445
+The voucher company checks the PIN.
+
+105
+00:06:19,485 --> 00:06:22,245
+The network checks that the number exists.
+
+106
+00:06:22,325 --> 00:06:25,765
+But no computer can check
+that it's the right person.
+
+107
+00:06:25,925 --> 00:06:30,165
+Type one digit wrong, and if that
+number is a real, active phone,
+
+108
+00:06:30,245 --> 00:06:32,565
+the airtime lands with a stranger.
+
+109
+00:06:32,685 --> 00:06:36,725
+Getting it back is hard,
+and sometimes impossible.
+
+110
+00:06:36,805 --> 00:06:42,245
+So three habits. One: check the
+number twice before you confirm.
+
+111
+00:06:42,325 --> 00:06:46,245
+Two six three, then the
+number without its first zero.
+
+112
+00:06:46,325 --> 00:06:50,085
+Two: keep the slip until
+the airtime has arrived.
+
+113
+00:06:50,165 --> 00:06:54,965
+Three: never send your PIN to
+anyone who asks for it in a message.
+
+114
+00:06:55,045 --> 00:06:58,245
+A PIN is cash. For years,
+
+115
+00:06:58,325 --> 00:07:01,205
+a lot of support went home hand to hand.
+
+116
+00:07:01,365 --> 00:07:05,978
+People gave money and parcels to bus
+drivers and travellers heading to Harare,
+
+117
+00:07:06,032 --> 00:07:07,765
+and hoped it arrived.
+
+118
+00:07:07,845 --> 00:07:09,925
+The bus still matters.
+
+119
+00:07:10,045 --> 00:07:11,285
+Last festive season,
+
+120
+00:07:11,365 --> 00:07:15,445
+Beitbridge border post handled more
+than six hundred and eighteen thousand
+
+121
+00:07:15,525 --> 00:07:19,165
+travellers. But a top-up
+doesn't wait at the border.
+
+122
+00:07:19,205 --> 00:07:22,885
+It doesn't need a bank account,
+or data, or a smartphone.
+
+123
+00:07:22,965 --> 00:07:26,325
+Just a slip, a code, and the right number.
+
+124
+00:07:26,605 --> 00:07:31,125
+So, how does fifty rand in
+Johannesburg become airtime in Harare?
+
+125
+00:07:31,245 --> 00:07:33,325
+It never crosses as money.
+
+126
+00:07:33,365 --> 00:07:36,272
+The till turns cash into a PIN.
+
+127
+00:07:36,298 --> 00:07:40,605
+A code carries that PIN
+over USSD, with no data.
+
+128
+00:07:40,645 --> 00:07:43,485
+The service checks the
+voucher and spends it.
+
+129
+00:07:43,525 --> 00:07:46,925
+A top-up network carries
+the order across the border.
+
+130
+00:07:46,965 --> 00:07:50,325
+And the network in Zimbabwe
+adds it to a balance.
+
+131
+00:07:50,405 --> 00:07:54,805
+Five stops. The only one
+you control is the number.
+
+132
+00:07:54,925 --> 00:07:57,645
+Check it twice. If you're in South Africa,
+
+133
+00:07:57,685 --> 00:08:02,485
+send airtime and data home with Fluxr:
+with a voucher and the code,
+
+134
+00:08:02,565 --> 00:08:07,898
+or in the app. Next on Fluxr
+Explains: festive-season scams,
+
+135
+00:08:07,952 --> 00:08:10,445
+how they work, and how to stay safe.
+
+136
+00:08:10,485 --> 00:08:12,485
+Subscribe, so you don't miss it.
+
