@@ -1,0 +1,71 @@
+{
+ "name": "FluxrExplains13_TopUpJourney_hq.mp4",
+ "bytes": 1006818089,
+ "sha256": "c7b546dc92dade0e2cccd94a929f6edc9de186a8388a394fff3b0125b9dbee72",
+ "parts": [
+  {
+   "file": "FluxrExplains13_TopUpJourney_hq.mp4.part00",
+   "bytes": 90000000,
+   "sha256": "eb39591a7bad84476798e1de66f3b642964eae5da32053b79bd1d22174e576ed"
+  },
+  {
+   "file": "FluxrExplains13_TopUpJourney_hq.mp4.part01",
+   "bytes": 90000000,
+   "sha256": "b1e8f6913683adf80068e1ee3f7cce06527c93ec8e0527d36203f0ca756c1546"
+  },
+  {
+   "file": "FluxrExplains13_TopUpJourney_hq.mp4.part02",
+   "bytes": 90000000,
+   "sha256": "38201f25d9f442614340dc4365ace2766d2b6d629012f6d5a9e385d938c74db8"
+  },
+  {
+   "file": "FluxrExplains13_TopUpJourney_hq.mp4.part03",
+   "bytes": 90000000,
+   "sha256": "363186378d505fb9ce80f89be3952f920654938541a5f76dd498f588c1a526f2"
+  },
+  {
+   "file": "FluxrExplains13_TopUpJourney_hq.mp4.part04",
+   "bytes": 90000000,
+   "sha256": "b51a9d50292c2c0257914f3222c620317a0fa5585d794599da7f3599d9512694"
+  },
+  {
+   "file": "FluxrExplains13_TopUpJourney_hq.mp4.part05",
+   "bytes": 90000000,
+   "sha256": "5ff571bf7b6dc50824efd661a0e1f3bfde9680f947d7c03cd871108dc1da0dbf"
+  },
+  {
+   "file": "FluxrExplains13_TopUpJourney_hq.mp4.part06",
+   "bytes": 90000000,
+   "sha256": "e2afb33ea96ac71ec1bdb2f6bcd6efcbd6dac543261c3322aa8e775b5a00a1b9"
+  },
+  {
+   "file": "FluxrExplains13_TopUpJourney_hq.mp4.part07",
+   "bytes": 90000000,
+   "sha256": "7d3e2eb0d39f7f35202bafa3bbfad321d06386f88d5172362e86cb0b493098dc"
+  },
+  {
+   "file": "FluxrExplains13_TopUpJourney_hq.mp4.part08",
+   "bytes": 90000000,
+   "sha256": "ca9308d90df38112360ec49e64a01275926005b17f5d5140813b092f92f5590b"
+  },
+  {
+   "file": "FluxrExplains13_TopUpJourney_hq.mp4.part09",
+   "bytes": 90000000,
+   "sha256": "41b2d99e08092d02fa8866dbddac009d074de0263575cd68b93d95b9f81cd841"
+  },
+  {
+   "file": "FluxrExplains13_TopUpJourney_hq.mp4.part10",
+   "bytes": 90000000,
+   "sha256": "e757895144450b24e60036b65c4c02eebfa26009abc690a69c21b8e5ea345733"
+  },
+  {
+   "file": "FluxrExplains13_TopUpJourney_hq.mp4.part11",
+   "bytes": 16818089,
+   "sha256": "5c49328b640a83aa186ec19a77b42ad785384165bbf622066222943ae508e99d"
+  }
+ ],
+ "metricool_post_id": "454704135",
+ "brand": "7157206",
+ "dest": "youtube",
+ "uploaded": false
+}
