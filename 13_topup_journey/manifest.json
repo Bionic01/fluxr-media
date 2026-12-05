@@ -67,5 +67,9 @@
  "metricool_post_id": "454704135",
  "brand": "7157206",
  "dest": "youtube",
- "uploaded": false
+ "uploaded": true,
+ "youtube_video_id": "MUrEI4TrzKk",
+ "uploaded_at": "2026-12-06 01:05 SAST",
+ "youtube_scheduled": "2026-12-08 17:00 Africa/Johannesburg",
+ "metricool_post_id_after_draft": "455872452"
 }
