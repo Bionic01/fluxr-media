@@ -1,0 +1,624 @@
+1
+00:00:00,400 --> 00:00:04,160
+A WhatsApp message.
+Hi Mum, my phone broke.
+
+2
+00:00:04,240 --> 00:00:06,640
+This is my new number, please save it.
+
+3
+00:00:06,960 --> 00:00:09,520
+A few minutes later: can you help?
+
+4
+00:00:09,600 --> 00:00:11,640
+I need money, urgently.
+
+5
+00:00:12,080 --> 00:00:14,000
+It's December in South Africa,
+
+6
+00:00:14,080 --> 00:00:17,920
+and messages like this are
+landing on phones everywhere.
+
+7
+00:00:18,000 --> 00:00:21,600
+Here's the short answer to
+how most festive scams work.
+
+8
+00:00:21,680 --> 00:00:23,920
+They don't break into anything.
+
+9
+00:00:24,000 --> 00:00:29,720
+They ask. They get you to hand over
+a code, a PIN or a payment yourself,
+
+10
+00:00:29,760 --> 00:00:32,080
+in a hurry. Last year,
+
+11
+00:00:32,160 --> 00:00:36,960
+South Africa's banks reported more than one
+hundred and ten thousand digital banking
+
+12
+00:00:37,040 --> 00:00:41,120
+crimes, and two point four
+billion rand in losses.
+
+13
+00:00:41,200 --> 00:00:43,680
+And SABRIC, the banks' crime centre,
+
+14
+00:00:43,760 --> 00:00:49,200
+says most of it came from people being
+tricked, not from banks being hacked.
+
+15
+00:00:49,320 --> 00:00:53,280
+So: five festive tricks,
+how each one works,
+
+16
+00:00:53,320 --> 00:00:56,240
+and the one rule that beats all of them.
+
+17
+00:00:56,320 --> 00:01:00,000
+The fourth one empties
+bank accounts fastest.
+
+18
+00:01:00,080 --> 00:01:02,960
+Meet Rudo. She works in Johannesburg,
+
+19
+00:01:03,080 --> 00:01:07,600
+and every December she sends support
+home to her mother in Bulawayo:
+
+20
+00:01:07,680 --> 00:01:11,000
+airtime, data, money for groceries.
+
+21
+00:01:11,040 --> 00:01:15,680
+Like a lot of people, she buys vouchers
+and sends airtime home with Fluxr,
+
+22
+00:01:15,760 --> 00:01:20,960
+our own service. So she knows a
+voucher PIN is worth real money.
+
+23
+00:01:21,040 --> 00:01:23,000
+Scammers know it too.
+
+24
+00:01:23,040 --> 00:01:27,520
+In November, the Southern African Fraud
+Prevention Service warned that festive
+
+25
+00:01:27,600 --> 00:01:30,693
+spending gives fraudsters more chances.
+
+26
+00:01:30,747 --> 00:01:36,160
+And a 2026 report it quoted found that only
+six percent of South Africans who met a
+
+27
+00:01:36,240 --> 00:01:42,080
+scam reported it. So let's follow
+Rudo through one week of messages.
+
+28
+00:01:42,120 --> 00:01:44,907
+Trick one: the new number.
+
+29
+00:01:45,013 --> 00:01:48,880
+Monday night. A message from
+a number Rudo doesn't know.
+
+30
+00:01:49,000 --> 00:01:53,520
+Hi sis, it's Tino. My phone
+broke, this is my new number.
+
+31
+00:01:53,720 --> 00:01:58,920
+Then the hurry: I'm stuck, I need
+transport money tonight, please.
+
+32
+00:01:58,960 --> 00:02:02,040
+It sounds like family, and it's urgent.
+
+33
+00:02:02,080 --> 00:02:06,000
+No time to think.
+The fix takes ten seconds.
+
+34
+00:02:06,080 --> 00:02:08,280
+Don't reply to the new number.
+
+35
+00:02:08,320 --> 00:02:12,080
+Call the old one,
+the number you already trust.
+
+36
+00:02:12,160 --> 00:02:15,080
+Rudo calls Tino. His phone is fine.
+
+37
+00:02:15,120 --> 00:02:17,440
+He's at home, watching TV.
+
+38
+00:02:17,520 --> 00:02:22,000
+Some families agree on a code
+word, for real emergencies.
+
+39
+00:02:22,040 --> 00:02:25,400
+Trick two: the code. Tuesday.
+
+40
+00:02:25,440 --> 00:02:28,600
+An SMS lands with a six digit code.
+
+41
+00:02:28,640 --> 00:02:33,720
+Then a WhatsApp from a friend's account:
+sorry, I sent you a code by mistake,
+
+42
+00:02:33,760 --> 00:02:35,480
+please send it to me.
+
+43
+00:02:35,520 --> 00:02:38,600
+That code is WhatsApp's registration code.
+
+44
+00:02:38,640 --> 00:02:42,840
+Whoever types it in can set up
+your WhatsApp on their own phone.
+
+45
+00:02:42,880 --> 00:02:46,720
+Then they message
+everyone you know, as you.
+
+46
+00:02:46,800 --> 00:02:49,640
+That's one way new number scams start.
+
+47
+00:02:49,680 --> 00:02:51,733
+So the rule is simple.
+
+48
+00:02:51,787 --> 00:02:56,427
+A WhatsApp registration code
+is never shared, whoever asks.
+
+49
+00:02:56,453 --> 00:03:00,600
+And it's worth turning on two-step
+verification in WhatsApp's settings,
+
+50
+00:03:00,640 --> 00:03:03,040
+so a code alone is not enough.
+
+51
+00:03:03,996 --> 00:03:06,476
+Trick three: the free voucher.
+
+52
+00:03:07,036 --> 00:03:09,356
+Wednesday, near the taxi rank.
+
+53
+00:03:09,676 --> 00:03:12,956
+A friendly stranger says
+Rudo has won a free voucher.
+
+54
+00:03:13,356 --> 00:03:15,996
+He just needs her phone
+for a second, to load it.
+
+55
+00:03:16,476 --> 00:03:18,236
+Open your banking app, he says.
+
+56
+00:03:18,636 --> 00:03:21,436
+Or, let me take a selfie,
+for verification.
+
+57
+00:03:21,996 --> 00:03:24,476
+Banks warn about exactly this.
+
+58
+00:03:24,956 --> 00:03:28,796
+While he is loading the voucher,
+he is really making payments,
+
+59
+00:03:28,916 --> 00:03:31,756
+or linking her banking
+app to his own phone.
+
+60
+00:03:32,236 --> 00:03:36,236
+Once she approves it, he can
+control her account from his phone.
+
+61
+00:03:36,796 --> 00:03:39,956
+And remember: a voucher PIN is cash.
+
+62
+00:03:40,156 --> 00:03:42,876
+Whoever has the PIN can spend it.
+
+63
+00:03:42,956 --> 00:03:48,796
+So never send it to anyone in a message,
+and never hand your phone to a stranger.
+
+64
+00:03:48,876 --> 00:03:52,476
+But the next trick doesn't need
+your phone in anyone's hands.
+
+65
+00:03:52,556 --> 00:03:54,956
+It just needs one phone call.
+
+66
+00:03:55,036 --> 00:03:58,556
+And at the end, three
+numbers worth saving tonight.
+
+67
+00:03:58,676 --> 00:04:01,116
+Right after a quick word from us.
+
+68
+00:04:01,156 --> 00:04:04,356
+In South Africa, like Rudo,
+with family back home?
+
+69
+00:04:04,556 --> 00:04:07,676
+Here's a safe way to send
+them airtime and data.
+
+70
+00:04:07,916 --> 00:04:12,236
+Buy a 1Voucher, OTT Voucher, Blu Voucher,
+
+71
+00:04:12,476 --> 00:04:16,716
+FNB Voucher or 4ALL
+Voucher at your local store.
+
+72
+00:04:16,956 --> 00:04:22,236
+Then there are two ways to use it,
+and your PIN never goes to a stranger.
+
+73
+00:04:22,316 --> 00:04:27,676
+One: on any phone, with no data,
+dial star one three zero,
+
+74
+00:04:27,756 --> 00:04:32,316
+star three one zero two six,
+star, your voucher PIN,
+
+75
+00:04:32,396 --> 00:04:36,956
+hash, yourself. Send airtime
+and data home to Bulawayo,
+
+76
+00:04:37,036 --> 00:04:40,236
+or top up your own phone
+here in South Africa.
+
+77
+00:04:40,396 --> 00:04:44,476
+Two: redeem the voucher in the
+Fluxr app as wallet credit.
+
+78
+00:04:44,556 --> 00:04:50,236
+Then buy airtime and data, here or back
+home, pay for electricity and bills,
+
+79
+00:04:50,316 --> 00:04:54,196
+and use Call Home, where you
+only pay once they answer.
+
+80
+00:04:54,476 --> 00:04:56,316
+Get Fluxr on Google Play.
+
+81
+00:04:57,036 --> 00:05:00,396
+Now, back to trick four: the bank call.
+
+82
+00:05:00,796 --> 00:05:03,436
+Thursday. Rudo's phone rings.
+
+83
+00:05:03,676 --> 00:05:07,036
+A calm voice says it's her
+bank's fraud department.
+
+84
+00:05:07,276 --> 00:05:11,036
+There's been a SIM swap on your
+number, someone is moving money.
+
+85
+00:05:11,116 --> 00:05:14,956
+To stop it, please read me
+the one time PIN we just sent.
+
+86
+00:05:15,276 --> 00:05:18,076
+That PIN is what lets
+the payment go through.
+
+87
+00:05:18,316 --> 00:05:20,396
+Reading it out hands it over.
+
+88
+00:05:20,716 --> 00:05:25,276
+The Southern African Fraud Prevention
+Service says callers pretend to be banks or
+
+89
+00:05:25,356 --> 00:05:29,116
+mobile networks, invent an
+emergency like a SIM swap,
+
+90
+00:05:29,196 --> 00:05:31,756
+and push you to share one time PINs.
+
+91
+00:05:31,996 --> 00:05:34,276
+Its advice is three words.
+
+92
+00:05:34,556 --> 00:05:37,516
+Just say goodbye. End the call.
+
+93
+00:05:37,996 --> 00:05:40,156
+Then call your bank yourself,
+
+94
+00:05:40,196 --> 00:05:43,796
+on the number on the back of
+your card or in its official app.
+
+95
+00:05:44,076 --> 00:05:46,316
+And a real SIM swap has a sign.
+
+96
+00:05:46,716 --> 00:05:50,876
+If your phone suddenly loses
+signal for no reason, SABRIC says,
+
+97
+00:05:51,116 --> 00:05:54,236
+report it to your bank and
+your network straight away.
+
+98
+00:05:55,184 --> 00:05:57,904
+Trick five: the holiday booking.
+
+99
+00:05:58,224 --> 00:06:02,944
+Friday. Rudo wants a cheap place
+for her family over the holidays.
+
+100
+00:06:03,024 --> 00:06:07,344
+A post shows a lovely house,
+well below the normal price.
+
+101
+00:06:07,424 --> 00:06:11,584
+Pay a deposit today, the owner
+says, someone else wants it.
+
+102
+00:06:11,704 --> 00:06:16,224
+This month, the police warned
+holidaymakers about exactly this:
+
+103
+00:06:16,384 --> 00:06:20,384
+fake listings with stolen photos
+on social media and WhatsApp,
+
+104
+00:06:20,504 --> 00:06:24,384
+and pressure to pay a
+deposit by EFT straight away.
+
+105
+00:06:24,504 --> 00:06:29,584
+Some families arrive to find an empty
+plot, or a house that was never for rent.
+
+106
+00:06:29,624 --> 00:06:35,024
+The police advice: check with the local
+tourism office, ask for a written quote,
+
+107
+00:06:35,104 --> 00:06:38,664
+and be wary of prices far
+below the normal rate.
+
+108
+00:06:39,104 --> 00:06:41,264
+Now look at all five together.
+
+109
+00:06:41,504 --> 00:06:44,184
+Every one has the same three parts.
+
+110
+00:06:44,464 --> 00:06:46,224
+Someone you can't check.
+
+111
+00:06:46,464 --> 00:06:52,144
+A hurry. And a request for something
+that unlocks your money: a code, a PIN,
+
+112
+00:06:52,184 --> 00:06:54,184
+an approval or a payment.
+
+113
+00:06:54,544 --> 00:06:56,064
+So here's the one rule.
+
+114
+00:06:56,464 --> 00:07:02,464
+If a message or a call asks for a code,
+a PIN or money in a hurry, stop.
+
+115
+00:07:02,704 --> 00:07:07,104
+Hang up. And check it yourself,
+through a number you already trust.
+
+116
+00:07:07,184 --> 00:07:09,904
+And if it already happened, act fast.
+
+117
+00:07:10,224 --> 00:07:11,824
+Here are the three numbers.
+
+118
+00:07:12,384 --> 00:07:15,664
+One: your bank's fraud line,
+on the back of your card.
+
+119
+00:07:16,064 --> 00:07:18,704
+Call it first, to stop the money.
+
+120
+00:07:18,864 --> 00:07:23,504
+Two: SAPS Crime Stop,
+oh eight six double oh,
+
+121
+00:07:23,584 --> 00:07:28,304
+one oh one one one. Three:
+the Yima scam hotline,
+
+122
+00:07:28,384 --> 00:07:32,464
+from the Southern African Fraud
+Prevention Service: oh eight three,
+
+123
+00:07:32,544 --> 00:07:35,024
+one two three, seven two two six.
+
+124
+00:07:35,904 --> 00:07:38,504
+So, how do festive scams work?
+
+125
+00:07:38,784 --> 00:07:41,024
+They don't hack. They ask.
+
+126
+00:07:41,264 --> 00:07:42,944
+The new number wants money.
+
+127
+00:07:43,344 --> 00:07:45,504
+The code takes over your WhatsApp.
+
+128
+00:07:45,904 --> 00:07:48,824
+The free voucher gets
+into your banking app.
+
+129
+00:07:49,024 --> 00:07:51,504
+The bank call wants your one time PIN.
+
+130
+00:07:51,904 --> 00:07:54,424
+And the cheap booking wants a deposit.
+
+131
+00:07:54,784 --> 00:07:57,504
+One rule beats them all: a code,
+
+132
+00:07:57,544 --> 00:08:01,664
+a PIN or money in a hurry
+means stop, and check.
+
+133
+00:08:01,984 --> 00:08:06,384
+If you're in South Africa, send
+airtime and data home with Fluxr:
+
+134
+00:08:06,464 --> 00:08:10,624
+with a voucher and the code you
+dial yourself, or in the app.
+
+135
+00:08:11,104 --> 00:08:13,984
+Next on Fluxr Explains: how Mukuru,
+
+136
+00:08:14,064 --> 00:08:17,184
+Mama Money and others send money home.
+
+137
+00:08:17,264 --> 00:08:21,584
+Subscribe, and send this video to
+someone who needs it before Christmas.
+
