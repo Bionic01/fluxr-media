@@ -1,76 +1,80 @@
 {
- "name": "FluxrExplains15_MukuruMamaMoney_hq.mp4",
- "bytes": 1101230517,
- "sha256": "fda796720b5e6a1d7b4011971f9af931f1a0d1f28d4e610466def90309aab718",
- "parts": [
-  {
-   "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part00",
-   "bytes": 90000000,
-   "sha256": "283626c37feee18b48e685f97723c2eb3db2556eeda1ef71b902158b7ee6270a"
-  },
-  {
-   "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part01",
-   "bytes": 90000000,
-   "sha256": "db30a6af9509fc5638d3a140e871f2fadbd47a160080ab97d8a301de7d19a994"
-  },
-  {
-   "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part02",
-   "bytes": 90000000,
-   "sha256": "e3a91901908ad54872fdc166dd253bfb2b890f2adb7951680e142a1732d213f5"
-  },
-  {
-   "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part03",
-   "bytes": 90000000,
-   "sha256": "6556981e364dbba286140699c52683f7c6ee8163bfc27f33cb241b60e7fb3e95"
-  },
-  {
-   "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part04",
-   "bytes": 90000000,
-   "sha256": "57d3fda73d72cc14c440267375098ea2894a880a07d28d9aef5919e7a89df7a0"
-  },
-  {
-   "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part05",
-   "bytes": 90000000,
-   "sha256": "4a472139e9516570e3765d179f36bb27ddf499f243deb33b5f61dc2f0f5a6626"
-  },
-  {
-   "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part06",
-   "bytes": 90000000,
-   "sha256": "768e9174ecca422011d2b5b05bb2dd547b136f22c878d5c76f5b3ead3a190af5"
-  },
-  {
-   "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part07",
-   "bytes": 90000000,
-   "sha256": "9a5a91b4de7e1f7305753eeb79832a08f3c8478c7315133c250445da75a126c5"
-  },
-  {
-   "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part08",
-   "bytes": 90000000,
-   "sha256": "1834c6764f140ac18fd4c54123c3fa50acdb060a8a0d62104daf2793d3aafa94"
-  },
-  {
-   "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part09",
-   "bytes": 90000000,
-   "sha256": "76de67af89b04fa77b165c4b5645ed660c3d2846cbfe05db0a11f2089e99ec99"
-  },
-  {
-   "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part10",
-   "bytes": 90000000,
-   "sha256": "1bd5887f17e4ffae4981c081c5f8d477aff8e874df2886341ff70a74de038b65"
-  },
-  {
-   "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part11",
-   "bytes": 90000000,
-   "sha256": "cbeeaad3fc4f44afb04486d7f115e85a11cb92deb985a84e8462ed3724bc3eb3"
-  },
-  {
-   "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part12",
-   "bytes": 21230517,
-   "sha256": "e1285154c27a2fd47d6d4789cb86a0694995658f8edbf99340113e923b28c48a"
-  }
- ],
- "metricool_post_id": "461526419",
- "brand": "7157206",
- "dest": "youtube",
- "uploaded": false
+  "name": "FluxrExplains15_MukuruMamaMoney_hq.mp4",
+  "bytes": 1101230517,
+  "sha256": "fda796720b5e6a1d7b4011971f9af931f1a0d1f28d4e610466def90309aab718",
+  "parts": [
+    {
+      "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part00",
+      "bytes": 90000000,
+      "sha256": "283626c37feee18b48e685f97723c2eb3db2556eeda1ef71b902158b7ee6270a"
+    },
+    {
+      "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part01",
+      "bytes": 90000000,
+      "sha256": "db30a6af9509fc5638d3a140e871f2fadbd47a160080ab97d8a301de7d19a994"
+    },
+    {
+      "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part02",
+      "bytes": 90000000,
+      "sha256": "e3a91901908ad54872fdc166dd253bfb2b890f2adb7951680e142a1732d213f5"
+    },
+    {
+      "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part03",
+      "bytes": 90000000,
+      "sha256": "6556981e364dbba286140699c52683f7c6ee8163bfc27f33cb241b60e7fb3e95"
+    },
+    {
+      "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part04",
+      "bytes": 90000000,
+      "sha256": "57d3fda73d72cc14c440267375098ea2894a880a07d28d9aef5919e7a89df7a0"
+    },
+    {
+      "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part05",
+      "bytes": 90000000,
+      "sha256": "4a472139e9516570e3765d179f36bb27ddf499f243deb33b5f61dc2f0f5a6626"
+    },
+    {
+      "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part06",
+      "bytes": 90000000,
+      "sha256": "768e9174ecca422011d2b5b05bb2dd547b136f22c878d5c76f5b3ead3a190af5"
+    },
+    {
+      "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part07",
+      "bytes": 90000000,
+      "sha256": "9a5a91b4de7e1f7305753eeb79832a08f3c8478c7315133c250445da75a126c5"
+    },
+    {
+      "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part08",
+      "bytes": 90000000,
+      "sha256": "1834c6764f140ac18fd4c54123c3fa50acdb060a8a0d62104daf2793d3aafa94"
+    },
+    {
+      "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part09",
+      "bytes": 90000000,
+      "sha256": "76de67af89b04fa77b165c4b5645ed660c3d2846cbfe05db0a11f2089e99ec99"
+    },
+    {
+      "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part10",
+      "bytes": 90000000,
+      "sha256": "1bd5887f17e4ffae4981c081c5f8d477aff8e874df2886341ff70a74de038b65"
+    },
+    {
+      "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part11",
+      "bytes": 90000000,
+      "sha256": "cbeeaad3fc4f44afb04486d7f115e85a11cb92deb985a84e8462ed3724bc3eb3"
+    },
+    {
+      "file": "FluxrExplains15_MukuruMamaMoney_hq.mp4.part12",
+      "bytes": 21230517,
+      "sha256": "e1285154c27a2fd47d6d4789cb86a0694995658f8edbf99340113e923b28c48a"
+    }
+  ],
+  "metricool_post_id": "461526419",
+  "brand": "7157206",
+  "dest": "youtube",
+  "uploaded": true,
+  "youtube_video_id": "DIbwR0F1kGw",
+  "uploaded_at": "2026-12-10 00:45 SAST",
+  "youtube_scheduled": "2026-12-12 17:00 Africa/Johannesburg",
+  "metricool_post_id_after_draft": "461576610"
 }
