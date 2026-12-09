@@ -1,0 +1,633 @@
+1
+00:00:00,400 --> 00:00:03,520
+Mukuru. Mama Money. Hello Paisa.
+
+2
+00:00:04,080 --> 00:00:08,000
+If you send money home from South
+Africa, you know these names.
+
+3
+00:00:08,240 --> 00:00:10,680
+Here's how they work, in one line.
+
+4
+00:00:10,960 --> 00:00:13,280
+Your rand never crosses the border.
+
+5
+00:00:13,760 --> 00:00:16,560
+Money is already waiting
+on the other side,
+
+6
+00:00:16,600 --> 00:00:19,480
+and the companies settle
+up behind the scenes.
+
+7
+00:00:19,760 --> 00:00:22,960
+And it's big. In 2024,
+
+8
+00:00:23,040 --> 00:00:27,680
+people in South Africa sent more than
+nineteen billion rand to the rest of southern
+
+9
+00:00:27,760 --> 00:00:29,920
+Africa through formal services.
+
+10
+00:00:30,160 --> 00:00:33,280
+That's fifteen point
+seven million transfers,
+
+11
+00:00:33,400 --> 00:00:36,640
+and three times more money than in 2016.
+
+12
+00:00:36,760 --> 00:00:42,000
+So how does cash handed over at a spaza
+in Johannesburg become US dollars in a
+
+13
+00:00:42,080 --> 00:00:43,920
+mother's hand in Harare?
+
+14
+00:00:44,000 --> 00:00:47,200
+Let's follow one transfer, in four steps.
+
+15
+00:00:47,280 --> 00:00:50,560
+And on the way: the limit
+on how much you can send,
+
+16
+00:00:50,640 --> 00:00:53,040
+and the one number that unlocks the money.
+
+17
+00:00:53,840 --> 00:00:58,880
+Meet Kuda. He works in Johannesburg,
+and his mother lives in Harare.
+
+18
+00:00:59,000 --> 00:01:03,280
+He sends her airtime and data
+with Fluxr, our own service.
+
+19
+00:01:03,320 --> 00:01:06,960
+But school fees and groceries
+need cash in her hand.
+
+20
+00:01:07,280 --> 00:01:09,280
+December makes it urgent.
+
+21
+00:01:09,320 --> 00:01:12,480
+In a FinMark Trust study
+supported by the Reserve Bank,
+
+22
+00:01:12,560 --> 00:01:17,600
+one Zimbabwean sender put it simply:
+everyone knows that December is coming,
+
+23
+00:01:17,680 --> 00:01:21,280
+money is needed. Before
+companies like these,
+
+24
+00:01:21,360 --> 00:01:24,160
+many people sent cash with
+someone travelling home.
+
+25
+00:01:24,560 --> 00:01:27,760
+A bus driver, a taxi driver, a runner.
+
+26
+00:01:28,080 --> 00:01:32,320
+Another sender in the same study
+explained why he switched to Mukuru.
+
+27
+00:01:32,880 --> 00:01:35,280
+Sometimes he would send
+the money with someone,
+
+28
+00:01:35,360 --> 00:01:40,000
+and they had many things they needed on
+the road, and ended up using that money.
+
+29
+00:01:40,120 --> 00:01:42,720
+So, it doesn't all get home.
+
+30
+00:01:42,800 --> 00:01:45,920
+So Kuda uses a money transfer company.
+
+31
+00:01:46,000 --> 00:01:48,400
+Here's what happens to his cash.
+
+32
+00:01:48,480 --> 00:01:54,000
+Step one: paying in. Kuda
+has cash, and he's not alone.
+
+33
+00:01:54,040 --> 00:01:57,440
+In the busiest corridors,
+like Zimbabwe and Malawi,
+
+34
+00:01:57,520 --> 00:02:03,120
+FinMark found that about eight or nine
+in every ten transfers start with cash.
+
+35
+00:02:03,200 --> 00:02:05,760
+So the companies go where the cash is.
+
+36
+00:02:05,840 --> 00:02:11,040
+In November, Mukuru added one hundred and
+seventy thousand cash pay-in points at
+
+37
+00:02:11,120 --> 00:02:15,520
+spaza shops, through a partnership
+with Flash, a payments company.
+
+38
+00:02:15,600 --> 00:02:19,600
+Kuda creates his order in the
+Mukuru app, finds a pay-in point,
+
+39
+00:02:19,720 --> 00:02:22,720
+and pays the cash at
+the spaza down the road.
+
+40
+00:02:22,800 --> 00:02:24,800
+Others start on the phone.
+
+41
+00:02:24,880 --> 00:02:30,000
+Mama Money, for example, lets people
+send from its app, or on WhatsApp.
+
+42
+00:02:30,080 --> 00:02:34,960
+Either way, Kuda's cash is now with
+the company, here in South Africa.
+
+43
+00:02:35,040 --> 00:02:37,440
+And it's going to stay here.
+
+44
+00:02:37,600 --> 00:02:42,800
+Step two: the rules. None of this is
+allowed without a licence from the South
+
+45
+00:02:42,880 --> 00:02:44,520
+African Reserve Bank.
+
+46
+00:02:44,560 --> 00:02:47,280
+It's called an ADLA:
+
+47
+00:02:47,360 --> 00:02:51,880
+an Authorised Dealer in foreign
+exchange with Limited Authority.
+
+48
+00:02:51,920 --> 00:02:56,960
+Mukuru, Mama Money and Hello Paisa
+are all on the Reserve Bank's list.
+
+49
+00:02:57,040 --> 00:03:01,080
+The Reserve Bank also sets the
+limits for these small transfers.
+
+50
+00:03:01,360 --> 00:03:04,480
+Five thousand rand per
+transaction, per day.
+
+51
+00:03:04,720 --> 00:03:08,560
+And twenty-five thousand rand
+per person, per calendar month.
+
+52
+00:03:09,040 --> 00:03:11,640
+To send, you show who you are.
+
+53
+00:03:11,920 --> 00:03:16,560
+The Reserve Bank's manual names a
+passport, an asylum seeker permit,
+
+54
+00:03:16,600 --> 00:03:22,160
+a refugee identity document, or another
+acceptable form of identification.
+
+55
+00:03:22,240 --> 00:03:27,040
+So Kuda's transfer is legal,
+recorded and inside the limit.
+
+56
+00:03:27,120 --> 00:03:30,720
+Now the interesting part:
+how does it get to Harare?
+
+57
+00:03:31,607 --> 00:03:34,807
+Step three: the money that doesn't travel.
+
+58
+00:03:35,447 --> 00:03:37,927
+Kuda's rand stays in South Africa.
+
+59
+00:03:38,487 --> 00:03:43,367
+In Harare, the company or its
+partner already holds US dollars,
+
+60
+00:03:43,447 --> 00:03:46,567
+paid in before Kuda ever
+walked into the spaza.
+
+61
+00:03:47,127 --> 00:03:48,807
+That's called pre-funding.
+
+62
+00:03:49,367 --> 00:03:54,007
+When Kuda's order goes through, that
+waiting money is set aside for his mother.
+
+63
+00:03:54,647 --> 00:03:59,047
+Later, the company settles up with
+its partners, behind the scenes.
+
+64
+00:03:59,367 --> 00:04:04,167
+Think of it as two pools of money,
+one on each side of the border.
+
+65
+00:04:04,207 --> 00:04:06,887
+Kuda's rand fills the pool here.
+
+66
+00:04:07,007 --> 00:04:09,767
+His mother is paid from the pool there.
+
+67
+00:04:09,887 --> 00:04:13,287
+What crosses the border
+straight away is not cash.
+
+68
+00:04:13,367 --> 00:04:18,087
+It's a message. And keeping
+that pool full costs money.
+
+69
+00:04:18,167 --> 00:04:23,687
+A 2024 report by the IMF and the World Bank
+on the South Africa to Zimbabwe corridor
+
+70
+00:04:23,927 --> 00:04:29,447
+says pre-funding, often in several
+currencies, raises the companies' costs,
+
+71
+00:04:29,527 --> 00:04:32,847
+and those costs end up
+in what customers pay.
+
+72
+00:04:33,287 --> 00:04:36,247
+So the dollars are waiting in Harare.
+
+73
+00:04:36,567 --> 00:04:39,287
+But how does Kuda's
+mother prove they're hers?
+
+74
+00:04:39,847 --> 00:04:42,447
+It all comes down to one number.
+
+75
+00:04:42,807 --> 00:04:45,047
+Right after a quick word from us.
+
+76
+00:04:45,367 --> 00:04:48,647
+In South Africa, like Kuda,
+with family back home?
+
+77
+00:04:48,887 --> 00:04:51,287
+For airtime and data, there's Fluxr.
+
+78
+00:04:51,687 --> 00:04:55,287
+Buy a 1Voucher, OTT Voucher, Blu Voucher,
+
+79
+00:04:55,447 --> 00:04:59,127
+FNB Voucher or 4ALL
+Voucher at your local store.
+
+80
+00:04:59,367 --> 00:05:01,647
+Then there are two ways to use it.
+
+81
+00:05:01,927 --> 00:05:06,967
+One: on any phone, with no data,
+dial star one three zero,
+
+82
+00:05:07,047 --> 00:05:11,607
+star three one zero two six,
+star, your voucher PIN, hash.
+
+83
+00:05:12,087 --> 00:05:17,687
+Send airtime and data home to Harare, or
+top up your own phone here in South Africa.
+
+84
+00:05:17,847 --> 00:05:21,767
+Two: redeem the voucher in the
+Fluxr app as wallet credit.
+
+85
+00:05:21,847 --> 00:05:27,287
+Then buy airtime and data, here or back
+home, pay for electricity and bills,
+
+86
+00:05:27,367 --> 00:05:31,167
+and use Call Home, where you
+only pay once they answer.
+
+87
+00:05:31,447 --> 00:05:33,687
+Get Fluxr on Google Play.
+
+88
+00:05:33,767 --> 00:05:35,527
+Now, back to Kuda's mother.
+
+89
+00:05:36,167 --> 00:05:38,647
+Step four: collecting.
+
+90
+00:05:38,727 --> 00:05:44,327
+When Kuda pays, Mukuru sends his mother
+a voucher number by SMS or WhatsApp.
+
+91
+00:05:44,447 --> 00:05:49,967
+She takes that number, with her ID, to a
+Mukuru branch, booth or collection partner.
+
+92
+00:05:50,247 --> 00:05:55,367
+Mukuru says it has more than two hundred
+and seventy pay-out locations in Zimbabwe,
+
+93
+00:05:55,407 --> 00:05:58,327
+and it pays out in US dollar notes.
+
+94
+00:05:58,367 --> 00:06:02,007
+Mama Money works with
+a token, sent by SMS.
+
+95
+00:06:02,087 --> 00:06:07,367
+Families can collect it at banks and
+shops, or move it into an EcoCash wallet.
+
+96
+00:06:07,447 --> 00:06:12,567
+Mama Money says it has more than sixteen
+thousand payout points in Zimbabwe.
+
+97
+00:06:12,687 --> 00:06:15,927
+That one number is the key to the money.
+
+98
+00:06:16,007 --> 00:06:20,807
+Mama Money's advice to families:
+keep it private, like a PIN.
+
+99
+00:06:20,847 --> 00:06:24,167
+Kuda's mother shows her number and her ID.
+
+100
+00:06:24,247 --> 00:06:28,327
+The dollars that were waiting in
+Harare are counted into her hand.
+
+101
+00:06:28,407 --> 00:06:31,607
+The rand Kuda paid is
+still in Johannesburg.
+
+102
+00:06:32,565 --> 00:06:35,485
+Now multiply Kuda by millions.
+
+103
+00:06:35,765 --> 00:06:39,925
+FinMark's figures come from the
+Reserve Bank's own reporting system.
+
+104
+00:06:40,245 --> 00:06:44,885
+Formal transfers from South Africa to the
+rest of southern Africa grew from just
+
+105
+00:06:44,965 --> 00:06:49,605
+under six billion rand in 2016
+to over nineteen billion in
+
+106
+00:06:49,725 --> 00:06:55,365
+2024. Zimbabwe alone received
+eight point five million transfers,
+
+107
+00:06:55,525 --> 00:07:00,725
+worth eleven point eight billion
+rand, in the year to October 2024.
+
+108
+00:07:00,805 --> 00:07:06,325
+And most transfers are small: between five
+hundred and about nineteen hundred rand.
+
+109
+00:07:06,405 --> 00:07:10,085
+Why the jump? COVID. In 2020,
+
+110
+00:07:10,165 --> 00:07:13,845
+travel restrictions cut off the
+bus drivers and the runners,
+
+111
+00:07:13,885 --> 00:07:16,325
+and people moved to formal services.
+
+112
+00:07:16,885 --> 00:07:22,845
+From 2019 to 2020 alone,
+remittances grew by fifty-two percent.
+
+113
+00:07:23,125 --> 00:07:25,645
+In Zimbabwe, that growth held.
+
+114
+00:07:25,925 --> 00:07:27,685
+But the old ways haven't gone.
+
+115
+00:07:28,165 --> 00:07:32,965
+In Malawi and Mozambique, formal
+transfers have fallen in recent years,
+
+116
+00:07:33,045 --> 00:07:37,045
+which FinMark reads as more
+money moving informally again.
+
+117
+00:07:37,365 --> 00:07:41,525
+And today, these companies want
+to be more than a way to send.
+
+118
+00:07:41,845 --> 00:07:46,085
+This year Mukuru launched an
+account and card in South Africa,
+
+119
+00:07:46,165 --> 00:07:48,565
+with Bank Zero holding
+the customers' money.
+
+120
+00:07:49,125 --> 00:07:53,845
+Mukuru says it has served seventeen
+million customers over two decades.
+
+121
+00:07:54,405 --> 00:07:58,565
+Business Day reports that it aims to
+double its customers in southern Africa.
+
+122
+00:07:59,205 --> 00:08:02,885
+Mama Money has a card too,
+also made with Bank Zero.
+
+123
+00:08:03,445 --> 00:08:08,645
+So the company you send home with may
+soon be the account your salary goes into.
+
+124
+00:08:09,045 --> 00:08:13,765
+So, how do Mukuru, Mama Money
+and others get money home?
+
+125
+00:08:13,925 --> 00:08:17,045
+Kuda pays in cash or on his phone.
+
+126
+00:08:17,125 --> 00:08:21,365
+A Reserve Bank licence sets
+the rules, and the limits:
+
+127
+00:08:21,525 --> 00:08:26,565
+five thousand rand per transaction
+a day, twenty-five thousand a month.
+
+128
+00:08:26,645 --> 00:08:31,965
+His rand stays here, while dollars
+already waiting in Harare are paid out.
+
+129
+00:08:32,245 --> 00:08:35,645
+And his mother collects
+with one number and her ID.
+
+130
+00:08:35,925 --> 00:08:38,125
+The money never crosses the border.
+
+131
+00:08:38,405 --> 00:08:41,765
+The message does.
+If you're in South Africa,
+
+132
+00:08:41,845 --> 00:08:44,965
+send airtime and data home with Fluxr:
+
+133
+00:08:45,045 --> 00:08:49,405
+with a voucher and the code you
+dial yourself, or in the app.
+
+134
+00:08:49,845 --> 00:08:51,845
+Next on Fluxr Explains:
+
+135
+00:08:52,085 --> 00:08:55,885
+why money transfers wait over
+the festive public holidays.
+
+136
+00:08:56,165 --> 00:08:58,085
+Subscribe for the next story.
+
