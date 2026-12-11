@@ -1,0 +1,588 @@
+1
+00:00:00,400 --> 00:00:02,960
+Wednesday, the sixteenth of December.
+
+2
+00:00:03,200 --> 00:00:08,800
+A public holiday. Lerato sends her
+mother in Polokwane five hundred rand.
+
+3
+00:00:09,000 --> 00:00:12,080
+Payment successful. But it doesn't arrive.
+
+4
+00:00:12,280 --> 00:00:16,800
+Why? A normal bank transfer
+only clears on business days,
+
+5
+00:00:16,840 --> 00:00:19,120
+and a public holiday is not one.
+
+6
+00:00:19,758 --> 00:00:23,838
+And this December has three public
+holidays, plus New Year's Day.
+
+7
+00:00:24,558 --> 00:00:26,798
+So where does Lerato's money wait?
+
+8
+00:00:27,038 --> 00:00:28,918
+Who moves it between the banks?
+
+9
+00:00:29,118 --> 00:00:34,318
+And what changed in 2023, so that
+some payments now land in seconds,
+
+10
+00:00:34,478 --> 00:00:36,038
+even on Christmas Day?
+
+11
+00:00:36,398 --> 00:00:38,758
+Let's follow her five hundred rand.
+
+12
+00:00:39,198 --> 00:00:41,998
+Meet Lerato. She works in Johannesburg.
+
+13
+00:00:42,558 --> 00:00:46,878
+She sends her mother airtime and
+data with Fluxr, our own service,
+
+14
+00:00:46,958 --> 00:00:48,718
+and that arrives straight away.
+
+15
+00:00:49,358 --> 00:00:53,438
+But groceries need money in the bank,
+so she makes a bank transfer.
+
+16
+00:00:53,998 --> 00:00:58,558
+For most people, that's an EFT,
+an electronic funds transfer.
+
+17
+00:00:59,278 --> 00:01:03,598
+It's December, and everyone is
+paying for something: the trip home,
+
+18
+00:01:03,678 --> 00:01:05,918
+groceries, school things for January.
+
+19
+00:01:06,398 --> 00:01:09,918
+And this month, the calendar
+is full of holidays.
+
+20
+00:01:10,238 --> 00:01:12,478
+To Lerato, the money has gone.
+
+21
+00:01:12,878 --> 00:01:16,198
+Her balance went down,
+and the app says paid.
+
+22
+00:01:16,478 --> 00:01:20,398
+But between her bank and her
+mother's bank, nothing has moved yet.
+
+23
+00:01:20,878 --> 00:01:23,118
+Her payment is waiting in a queue.
+
+24
+00:01:23,598 --> 00:01:25,918
+And her mother is waiting at the shop.
+
+25
+00:01:26,798 --> 00:01:28,558
+Part one: the queue.
+
+26
+00:01:29,278 --> 00:01:31,998
+A normal EFT doesn't travel alone.
+
+27
+00:01:32,558 --> 00:01:36,638
+Banks collect payments into batches,
+and send them to a clearing house.
+
+28
+00:01:37,118 --> 00:01:39,278
+In South Africa, that's PayInc.
+
+29
+00:01:39,838 --> 00:01:43,038
+Until last year it was
+called BankservAfrica,
+
+30
+00:01:43,118 --> 00:01:47,838
+and it started in 1972 as the
+Automated Clearing Bureau,
+
+31
+00:01:47,878 --> 00:01:50,598
+the country's first
+payments clearing house.
+
+32
+00:01:50,958 --> 00:01:54,798
+The clearing house works out
+who owes whom, bank by bank.
+
+33
+00:01:55,518 --> 00:01:59,838
+Say the customers of one bank send
+thousands of payments to another bank,
+
+34
+00:01:59,918 --> 00:02:02,958
+and that bank's customers
+send almost as many back.
+
+35
+00:02:03,598 --> 00:02:08,598
+Instead of moving every single payment,
+the banks only settle the difference.
+
+36
+00:02:08,878 --> 00:02:10,478
+They settle it with each other,
+
+37
+00:02:10,558 --> 00:02:15,758
+in money held at the South African Reserve
+Bank, through a system called SAMOS.
+
+38
+00:02:16,078 --> 00:02:17,758
+Think of it like a taxi rank.
+
+39
+00:02:18,238 --> 00:02:20,878
+Your payment doesn't leave
+the moment it gets in.
+
+40
+00:02:21,198 --> 00:02:23,118
+It waits for the taxi to fill up.
+
+41
+00:02:23,598 --> 00:02:26,798
+And this taxi only runs on business days.
+
+42
+00:02:27,518 --> 00:02:29,358
+Part two: the calendar.
+
+43
+00:02:30,158 --> 00:02:33,278
+On a public holiday,
+the taxi stays parked.
+
+44
+00:02:33,758 --> 00:02:35,118
+On the ninth of December,
+
+45
+00:02:35,198 --> 00:02:39,118
+the Reserve Bank announced that it will be
+closed for trading and settlement on the
+
+46
+00:02:39,278 --> 00:02:43,438
+sixteenth of December,
+on Christmas Day and on New Year's Day.
+
+47
+00:02:43,998 --> 00:02:49,198
+In its own words: no settlement will
+take place via SAMOS on those dates.
+
+48
+00:02:49,278 --> 00:02:51,798
+The banks publish their own rules too.
+
+49
+00:02:52,078 --> 00:02:55,198
+One big bank's payment
+rules say it plainly.
+
+50
+00:02:55,518 --> 00:02:59,518
+Sundays and public holidays
+are not business days.
+
+51
+00:02:59,598 --> 00:03:04,558
+A payment set up on one of those days is
+only processed on the next valid business
+
+52
+00:03:04,678 --> 00:03:09,838
+day. Another bank's table warns that
+when public holidays come back to back,
+
+53
+00:03:09,918 --> 00:03:13,278
+a transfer can take up
+to three business days.
+
+54
+00:03:13,358 --> 00:03:18,398
+So Lerato's five hundred rand waits
+for Thursday, the next business day,
+
+55
+00:03:18,478 --> 00:03:23,438
+and it can take longer, depending
+on her bank and the time she paid.
+
+56
+00:03:23,558 --> 00:03:25,118
+Now look at Christmas.
+
+57
+00:03:25,198 --> 00:03:29,598
+It's Thursday the twenty-fourth,
+in the evening, after the cut-off.
+
+58
+00:03:29,678 --> 00:03:31,758
+Friday is Christmas Day.
+
+59
+00:03:32,078 --> 00:03:34,558
+Saturday is the Day of Goodwill.
+
+60
+00:03:34,878 --> 00:03:37,158
+Sunday isn't a business day.
+
+61
+00:03:37,438 --> 00:03:41,758
+So a normal transfer can wait
+until Monday, the twenty-eighth.
+
+62
+00:03:41,838 --> 00:03:46,158
+Four days. And New Year's
+Day falls on a Friday too.
+
+63
+00:03:46,278 --> 00:03:51,438
+So a transfer made late on the
+thirty-first can wait into the new year.
+
+64
+00:03:51,558 --> 00:03:56,158
+So how do some people get paid in
+seconds, even on Christmas Day?
+
+65
+00:03:56,418 --> 00:03:58,578
+right after a quick word from us.
+
+66
+00:03:59,306 --> 00:04:01,226
+In South Africa, like Lerato?
+
+67
+00:04:01,786 --> 00:04:06,826
+For airtime and data, there's Fluxr,
+and it works on public holidays too.
+
+68
+00:04:06,906 --> 00:04:10,826
+Buy a 1Voucher, OTT Voucher, Blu Voucher,
+
+69
+00:04:10,906 --> 00:04:15,306
+FNB Voucher or 4ALL
+Voucher at your local store.
+
+70
+00:04:15,506 --> 00:04:18,026
+Then there are two ways to use it.
+
+71
+00:04:18,186 --> 00:04:23,466
+One: on any phone, with no data,
+dial star one three zero,
+
+72
+00:04:23,666 --> 00:04:28,506
+star three one zero two six,
+star, your voucher PIN, hash.
+
+73
+00:04:28,746 --> 00:04:31,306
+Top up your own phone
+here in South Africa,
+
+74
+00:04:31,426 --> 00:04:34,826
+or send airtime and data
+to family back home.
+
+75
+00:04:34,986 --> 00:04:38,866
+Two: redeem the voucher in the
+Fluxr app as wallet credit.
+
+76
+00:04:39,066 --> 00:04:44,426
+Then buy airtime and data, here or back
+home, pay for electricity and bills,
+
+77
+00:04:44,506 --> 00:04:48,186
+and use Call Home.
+Get Fluxr on Google Play.
+
+78
+00:04:48,916 --> 00:04:50,436
+Now, back to Lerato.
+
+79
+00:04:51,515 --> 00:04:53,955
+Part three: the fast lane.
+
+80
+00:04:54,315 --> 00:04:59,995
+In March 2023, BankservAfrica
+and the banks launched PayShap.
+
+81
+00:05:00,075 --> 00:05:04,315
+South Africa already had
+faster payments since 2006.
+
+82
+00:05:04,395 --> 00:05:07,835
+But one big bank's older
+real-time option, for example,
+
+83
+00:05:07,955 --> 00:05:12,075
+is charged at a premium rate,
+and runs only six days a week,
+
+84
+00:05:12,155 --> 00:05:14,875
+not on Sundays or public holidays.
+
+85
+00:05:14,995 --> 00:05:18,555
+PayShap was built for
+everyone, on the phone.
+
+86
+00:05:18,675 --> 00:05:20,955
+PayShap doesn't wait for a batch.
+
+87
+00:05:21,035 --> 00:05:26,315
+Each payment is cleared on its own,
+in seconds, and it's final.
+
+88
+00:05:26,355 --> 00:05:28,555
+And it doesn't stop for holidays.
+
+89
+00:05:28,635 --> 00:05:32,715
+The banks' own PayShap pages
+say it works 24/7,
+
+90
+00:05:32,795 --> 00:05:35,275
+even on weekends and public holidays.
+
+91
+00:05:35,355 --> 00:05:37,515
+You don't need an account number either.
+
+92
+00:05:37,555 --> 00:05:42,275
+You can pay to a Shap ID, which is
+usually the person's cellphone number.
+
+93
+00:05:42,315 --> 00:05:46,555
+It looks like this. Open your
+banking app, choose PayShap,
+
+94
+00:05:46,635 --> 00:05:50,275
+type in the cellphone number
+and the amount, and confirm.
+
+95
+00:05:50,315 --> 00:05:53,355
+A few seconds later,
+it's in their account.
+
+96
+00:05:53,475 --> 00:05:56,675
+There are limits. In November 2024,
+
+97
+00:05:56,715 --> 00:06:01,835
+the system's limit per payment went from
+three thousand rand to fifty thousand rand.
+
+98
+00:06:01,915 --> 00:06:05,955
+But each bank sets its own
+limit, and its own fee.
+
+99
+00:06:05,995 --> 00:06:11,675
+And people use it. A March 2025 industry
+report counted over twenty-eight
+
+100
+00:06:11,835 --> 00:06:13,488
+million Shap IDs,
+
+101
+00:06:13,542 --> 00:06:19,475
+and over thirty million PayShap payments
+in a single month: December 2024.
+
+102
+00:06:19,515 --> 00:06:23,595
+There's one catch. Both
+banks have to offer PayShap.
+
+103
+00:06:23,675 --> 00:06:27,795
+If they do, Lerato's five
+hundred rand lands in seconds,
+
+104
+00:06:27,835 --> 00:06:29,875
+even on the sixteenth.
+
+105
+00:06:29,915 --> 00:06:34,275
+So what should you do this December,
+so your money doesn't get stuck?
+
+106
+00:06:35,253 --> 00:06:37,093
+Three rules for this December.
+
+107
+00:06:37,573 --> 00:06:39,893
+Rule one: send early.
+
+108
+00:06:40,133 --> 00:06:44,453
+Make normal transfers early on the
+last business day before a holiday.
+
+109
+00:06:44,693 --> 00:06:47,173
+This year, that's Tuesday the fifteenth,
+
+110
+00:06:47,373 --> 00:06:50,773
+Thursday the twenty-fourth
+and Thursday the thirty-first.
+
+111
+00:06:50,853 --> 00:06:53,013
+Check your bank's
+cut-off time in your app.
+
+112
+00:06:53,493 --> 00:06:58,453
+Rule two: if it's urgent,
+and both banks offer it, use PayShap.
+
+113
+00:06:58,773 --> 00:07:01,573
+Check your limit and the
+fee in your app first,
+
+114
+00:07:01,613 --> 00:07:05,973
+and check the name before you confirm,
+because an instant payment is final.
+
+115
+00:07:06,533 --> 00:07:11,813
+Rule three: a payment successful screen
+only means the money has left your account.
+
+116
+00:07:11,973 --> 00:07:15,093
+It has arrived only when it
+shows in the other account.
+
+117
+00:07:15,413 --> 00:07:19,253
+So before you hand over goods,
+or tell family the money is there,
+
+118
+00:07:19,333 --> 00:07:20,853
+wait until it reflects.
+
+119
+00:07:21,413 --> 00:07:24,853
+Three holidays, one queue,
+and one fast lane.
+
+120
+00:07:25,253 --> 00:07:26,693
+So here's the whole journey.
+
+121
+00:07:27,093 --> 00:07:30,773
+Lerato's transfer joined a batch,
+waited for a business day,
+
+122
+00:07:30,853 --> 00:07:33,893
+and was settled between the
+banks at the Reserve Bank.
+
+123
+00:07:33,973 --> 00:07:38,773
+On a public holiday, that settlement
+stops, and the taxi stays parked.
+
+124
+00:07:38,893 --> 00:07:41,973
+PayShap skips the queue,
+any day of the week.
+
+125
+00:07:42,053 --> 00:07:45,973
+So this December,
+send early, or send fast.
+
+126
+00:07:46,053 --> 00:07:50,053
+And for airtime and data,
+in South Africa, there's Fluxr.
+
+127
+00:07:50,373 --> 00:07:51,893
+Subscribe for the next story.
+
