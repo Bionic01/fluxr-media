@@ -1,0 +1,645 @@
+1
+00:00:00,400 --> 00:00:03,680
+A spaza shop in Tembisa,
+seven in the evening.
+
+2
+00:00:04,240 --> 00:00:08,400
+A man hands over twenty rand
+and says: airtime, please.
+
+3
+00:00:08,480 --> 00:00:14,160
+Busi taps a little machine next to the till,
+and two seconds later his phone buzzes.
+
+4
+00:00:14,480 --> 00:00:17,760
+No card. No bank. No app.
+
+5
+00:00:17,880 --> 00:00:21,920
+That little machine is how millions
+of South Africans buy airtime,
+
+6
+00:00:22,000 --> 00:00:23,920
+data and electricity.
+
+7
+00:00:24,000 --> 00:00:28,933
+And inside it is a clock,
+counting minutes since 1993,
+
+8
+00:00:28,987 --> 00:00:34,160
+that in 2024 almost stopped millions
+of prepaid meters from taking new
+
+9
+00:00:34,240 --> 00:00:39,680
+electricity. So how does twenty rand
+at a counter turn into airtime in
+
+10
+00:00:39,760 --> 00:00:43,440
+seconds? Who is on the
+other side of the machine?
+
+11
+00:00:43,520 --> 00:00:46,080
+And what does the shop actually earn?
+
+12
+00:00:46,160 --> 00:00:48,640
+Let's look behind the counter.
+
+13
+00:00:48,720 --> 00:00:54,533
+Meet Busi. She runs a spaza, a small
+shop in the front room of her house.
+
+14
+00:00:54,587 --> 00:00:58,960
+And she sells one thing that
+never runs out of stock: airtime,
+
+15
+00:00:59,240 --> 00:01:00,960
+data and electricity.
+
+16
+00:01:01,040 --> 00:01:03,280
+Because it isn't stock at all.
+
+17
+00:01:03,320 --> 00:01:07,653
+It's a number. Busi doesn't
+keep boxes of airtime cards.
+
+18
+00:01:07,707 --> 00:01:11,800
+She has a small vending machine,
+about the size of a card machine.
+
+19
+00:01:11,840 --> 00:01:14,920
+Some shops use an app on a phone instead.
+
+20
+00:01:14,960 --> 00:01:20,920
+Every sale is a message: this much
+airtime, for this number, from this shop.
+
+21
+00:01:20,960 --> 00:01:24,120
+Some of her customers
+are sending support home.
+
+22
+00:01:24,160 --> 00:01:26,280
+With Fluxr, our own service,
+
+23
+00:01:26,320 --> 00:01:31,640
+a voucher from this same counter becomes
+airtime and data for family back home.
+
+24
+00:01:31,680 --> 00:01:34,840
+More on that later. Why does it matter?
+
+25
+00:01:34,880 --> 00:01:38,040
+In South Africa, most phones are prepaid.
+
+26
+00:01:38,080 --> 00:01:40,040
+In its 2026 report,
+
+27
+00:01:40,080 --> 00:01:45,440
+the regulator ICASA counted about
+ninety-six and a half million prepaid mobile
+
+28
+00:01:45,520 --> 00:01:49,040
+subscriptions, out of a
+hundred and seventeen million.
+
+29
+00:01:49,120 --> 00:01:51,160
+More than eight in ten.
+
+30
+00:01:51,200 --> 00:01:55,880
+And every prepaid phone needs
+somebody to sell it the next top-up.
+
+31
+00:01:55,920 --> 00:01:58,640
+Very often, that's a spaza.
+
+32
+00:01:58,760 --> 00:02:03,640
+Part one: airtime. The machine
+can sell it in two ways.
+
+33
+00:02:03,680 --> 00:02:06,080
+The first is a printed voucher.
+
+34
+00:02:06,200 --> 00:02:11,000
+Busi picks the network and the amount,
+and the machine prints a slip with a PIN.
+
+35
+00:02:11,040 --> 00:02:15,013
+The customer loads it onto their
+own phone, whenever they like.
+
+36
+00:02:15,067 --> 00:02:17,480
+The second is a direct top-up.
+
+37
+00:02:17,520 --> 00:02:20,107
+Busi types in the
+customer's cellphone number,
+
+38
+00:02:20,133 --> 00:02:23,040
+and the airtime goes
+straight onto that phone.
+
+39
+00:02:23,120 --> 00:02:26,027
+No slip, no PIN. Either way,
+
+40
+00:02:26,053 --> 00:02:29,240
+the machine sends the
+request to a vending company.
+
+41
+00:02:29,280 --> 00:02:33,760
+The vending company passes it
+to the network: Vodacom, MTN,
+
+42
+00:02:33,840 --> 00:02:38,680
+Cell C or Telkom. The network
+loads the airtime and answers.
+
+43
+00:02:38,720 --> 00:02:44,453
+Busi's screen says successful, the
+phone buzzes, and her balance goes down.
+
+44
+00:02:44,507 --> 00:02:46,960
+And here's the part nobody sees.
+
+45
+00:02:47,040 --> 00:02:51,640
+Busi pays first. Flash,
+one of the big vending companies,
+
+46
+00:02:51,680 --> 00:02:55,560
+tells its traders to deposit
+funds before they start trading,
+
+47
+00:02:55,600 --> 00:02:58,400
+and every sale comes off that balance.
+
+48
+00:02:58,480 --> 00:03:02,640
+If her balance runs out on a
+Friday night, so does her airtime.
+
+49
+00:03:03,326 --> 00:03:05,766
+Part two: electricity.
+
+50
+00:03:06,206 --> 00:03:10,846
+Electricity works differently,
+because a meter isn't a phone.
+
+51
+00:03:10,926 --> 00:03:13,486
+When Busi sells prepaid electricity,
+
+52
+00:03:13,566 --> 00:03:18,766
+the machine asks for the meter number
+and prints a token: twenty digits.
+
+53
+00:03:18,846 --> 00:03:22,926
+At home, the customer types those
+twenty digits into the meter,
+
+54
+00:03:23,006 --> 00:03:24,846
+and the units appear.
+
+55
+00:03:24,966 --> 00:03:28,286
+That token only works on that one meter.
+
+56
+00:03:28,366 --> 00:03:31,966
+It's encrypted.
+And inside it is a time stamp,
+
+57
+00:03:32,166 --> 00:03:34,366
+called the token identifier:
+
+58
+00:03:34,446 --> 00:03:39,246
+the number of minutes since
+the first of January, 1993.
+
+59
+00:03:39,326 --> 00:03:42,286
+The meter remembers the last fifty tokens,
+
+60
+00:03:42,366 --> 00:03:45,406
+so the same slip can't be used twice.
+
+61
+00:03:45,486 --> 00:03:50,446
+But that counter only had room for about
+sixteen point eight million minutes.
+
+62
+00:03:50,526 --> 00:03:53,113
+That's about thirty-two years.
+
+63
+00:03:53,219 --> 00:03:55,926
+Count thirty-two years from 1993,
+
+64
+00:03:55,966 --> 00:03:59,446
+and you land in November 2024.
+
+65
+00:03:59,486 --> 00:04:04,726
+On the twenty-fourth of November
+2024, the counter rolled over.
+
+66
+00:04:04,766 --> 00:04:10,566
+After that, a meter that hadn't been
+reset would reject new tokens as old ones.
+
+67
+00:04:10,606 --> 00:04:15,646
+So Eskom and the municipalities
+had to reset millions of meters.
+
+68
+00:04:15,686 --> 00:04:20,806
+Eskom alone had six point eight
+million prepaid meters in its areas.
+
+69
+00:04:20,846 --> 00:04:26,286
+The fix was two more twenty-digit
+codes, called key change tokens.
+
+70
+00:04:26,366 --> 00:04:30,646
+And Eskom said those were available
+only from physical vending agents,
+
+71
+00:04:30,686 --> 00:04:33,606
+because online vendors
+couldn't generate them.
+
+72
+00:04:33,646 --> 00:04:36,846
+In other words: counters like Busi's.
+
+73
+00:04:36,926 --> 00:04:40,206
+So did every meter make it in time?
+
+74
+00:04:40,286 --> 00:04:45,646
+Not quite. And the companies behind these
+machines are bigger than you'd think.
+
+75
+00:04:45,726 --> 00:04:48,526
+Right after a quick word from us.
+
+76
+00:04:48,606 --> 00:04:51,326
+In South Africa, like Busi's customers?
+
+77
+00:04:51,406 --> 00:04:56,886
+That same counter sells vouchers
+too: a 1Voucher, OTT Voucher,
+
+78
+00:04:56,926 --> 00:05:01,446
+Blu Voucher, FNB Voucher
+or 4ALL Voucher.
+
+79
+00:05:01,486 --> 00:05:04,726
+With Fluxr, there
+are two ways to use one.
+
+80
+00:05:04,766 --> 00:05:10,126
+One: on any phone, with no data,
+dial star one three zero,
+
+81
+00:05:10,206 --> 00:05:15,539
+star three one zero two six,
+star, your voucher PIN, hash.
+
+82
+00:05:15,593 --> 00:05:18,126
+Top up your own phone
+here in South Africa,
+
+83
+00:05:18,206 --> 00:05:21,606
+or send airtime and data
+to family back home.
+
+84
+00:05:21,646 --> 00:05:25,286
+Two: redeem it in the
+Fluxr app as wallet credit.
+
+85
+00:05:25,326 --> 00:05:30,806
+Then buy airtime and data, here or back
+home, pay for electricity and bills,
+
+86
+00:05:30,846 --> 00:05:35,246
+and use Call Home.
+Get Fluxr on Google Play.
+
+87
+00:05:35,326 --> 00:05:37,606
+Now, back behind the counter.
+
+88
+00:05:37,646 --> 00:05:41,539
+First, those meters.
+The day after the deadline,
+
+89
+00:05:41,593 --> 00:05:46,366
+the Western Cape alone reported more
+than fourteen thousand meters still not
+
+90
+00:05:46,886 --> 00:05:51,686
+updated. Eskom said the last step
+could still be done after the deadline.
+
+91
+00:05:51,726 --> 00:05:56,366
+So the counter rolled over,
+and the lights mostly stayed on.
+
+92
+00:05:56,526 --> 00:06:00,206
+Part three: the network
+behind the machine.
+
+93
+00:06:00,286 --> 00:06:03,526
+So who is on the other
+side of Busi's machine?
+
+94
+00:06:03,566 --> 00:06:06,726
+Mostly a few big vending companies.
+
+95
+00:06:06,766 --> 00:06:10,766
+One is Flash, owned by Pepkor,
+the group behind PEP.
+
+96
+00:06:10,846 --> 00:06:13,006
+In November 2025,
+
+97
+00:06:13,086 --> 00:06:17,566
+Business Day reported that Flash is
+available to about a hundred and seventy-five
+
+98
+00:06:17,806 --> 00:06:21,006
+thousand informal traders,
+selling airtime,
+
+99
+00:06:21,086 --> 00:06:23,886
+mobile data and prepaid electricity.
+
+100
+00:06:24,206 --> 00:06:26,126
+In July 2026,
+
+101
+00:06:26,206 --> 00:06:30,126
+Pepkor announced a deal to
+merge Flash with Shop2Shop,
+
+102
+00:06:30,286 --> 00:06:32,606
+another platform for informal traders.
+
+103
+00:06:32,846 --> 00:06:34,846
+It still needs regulators' approval.
+
+104
+00:06:35,486 --> 00:06:39,286
+Another is the machine many
+shops still call Kazang.
+
+105
+00:06:39,566 --> 00:06:44,046
+Since the first of August
+2026, it's simply Lesaka,
+
+106
+00:06:44,166 --> 00:06:47,206
+after Lesaka brought its
+brands under one name.
+
+107
+00:06:47,486 --> 00:06:48,686
+Announcing the change,
+
+108
+00:06:48,766 --> 00:06:53,086
+it said Kazang supports over a
+hundred thousand micro merchants,
+
+109
+00:06:53,366 --> 00:06:56,446
+processing around three
+million transactions a day.
+
+110
+00:06:56,766 --> 00:06:58,966
+And how many spazas are there?
+
+111
+00:06:59,246 --> 00:07:03,406
+When the national registration
+closed in February 2025,
+
+112
+00:07:03,486 --> 00:07:08,526
+municipalities reported about eighty-two
+thousand spaza shops registered.
+
+113
+00:07:08,646 --> 00:07:11,646
+Lesaka's own estimate, in 2023,
+
+114
+00:07:11,726 --> 00:07:15,006
+was about a hundred thousand
+spazas and superettes.
+
+115
+00:07:15,685 --> 00:07:18,645
+Part four: what the shop earns.
+
+116
+00:07:18,965 --> 00:07:22,005
+So does Busi get rich selling airtime?
+
+117
+00:07:22,325 --> 00:07:27,205
+No. She earns a small commission on
+each sale, set further up the chain.
+
+118
+00:07:27,765 --> 00:07:32,245
+In September 2026, Lesaka
+said its sales of airtime,
+
+119
+00:07:32,445 --> 00:07:37,445
+data and similar prepaid products fell
+about a quarter after the mobile networks
+
+120
+00:07:37,525 --> 00:07:39,205
+changed their commission structures.
+
+121
+00:07:39,845 --> 00:07:41,805
+So why sell it at all?
+
+122
+00:07:42,085 --> 00:07:44,565
+Because it brings people through the door.
+
+123
+00:07:44,885 --> 00:07:49,405
+Flash's own pitch to traders is that
+these services boost foot traffic.
+
+124
+00:07:49,685 --> 00:07:54,405
+Someone who comes in for twenty rand of
+airtime might leave with bread and milk too.
+
+125
+00:07:54,645 --> 00:07:57,365
+The airtime is the reason to walk in.
+
+126
+00:07:57,685 --> 00:07:59,645
+So here's the whole journey.
+
+127
+00:07:59,925 --> 00:08:02,285
+Twenty rand crosses Busi's counter.
+
+128
+00:08:02,485 --> 00:08:05,285
+Her machine sends a message
+to a vending company.
+
+129
+00:08:05,525 --> 00:08:09,365
+The company asks the network
+for airtime, or for electricity,
+
+130
+00:08:09,445 --> 00:08:12,885
+makes a twenty-digit
+token locked to one meter.
+
+131
+00:08:13,125 --> 00:08:17,045
+Seconds later, a phone
+buzzes or a meter fills up.
+
+132
+00:08:17,125 --> 00:08:19,565
+And Busi keeps a small commission.
+
+133
+00:08:19,925 --> 00:08:25,165
+Next time you buy airtime at a spaza,
+you'll know: it isn't a card in a drawer.
+
+134
+00:08:25,365 --> 00:08:28,205
+It's a message, a number and a clock.
+
+135
+00:08:28,485 --> 00:08:29,605
+And in South Africa,
+
+136
+00:08:29,765 --> 00:08:34,005
+a voucher from that same counter
+can become airtime and data,
+
+137
+00:08:34,085 --> 00:08:36,405
+here or back home, with Fluxr.
+
+138
+00:08:37,045 --> 00:08:42,365
+Dial star one three zero,
+star three one zero two six, star,
+
+139
+00:08:42,485 --> 00:08:46,325
+your voucher PIN, hash,
+or use the Fluxr app.
+
+140
+00:08:46,805 --> 00:08:48,725
+Subscribe for the next story.
+
