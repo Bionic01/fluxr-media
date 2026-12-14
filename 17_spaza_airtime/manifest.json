@@ -1,0 +1,76 @@
+{
+ "name": "FluxrExplains17_SpazaAirtime_hq.mp4",
+ "bytes": 1096185538,
+ "sha256": "bf61466f35e6793932377ca290911bffab7ac28ad3d2db02fac4db1298c8c306",
+ "parts": [
+  {
+   "file": "FluxrExplains17_SpazaAirtime_hq.mp4.part00",
+   "bytes": 90000000,
+   "sha256": "496abce43fcadd5b3abb7c9028f048abc76c45573058898dd8a59a3e0266e4fc"
+  },
+  {
+   "file": "FluxrExplains17_SpazaAirtime_hq.mp4.part01",
+   "bytes": 90000000,
+   "sha256": "496507a413bb60c2a90b4e08fc91bece16760328ba7f72b150d7bd2c4827426f"
+  },
+  {
+   "file": "FluxrExplains17_SpazaAirtime_hq.mp4.part02",
+   "bytes": 90000000,
+   "sha256": "a7ae6610872b2386ea5d72320b97773c02c1ccfdd3e2ff63224bb99dad9675c4"
+  },
+  {
+   "file": "FluxrExplains17_SpazaAirtime_hq.mp4.part03",
+   "bytes": 90000000,
+   "sha256": "10fd91933549e493bb29f245ba18325e898ca5b173d038e1ca4c642ce4897312"
+  },
+  {
+   "file": "FluxrExplains17_SpazaAirtime_hq.mp4.part04",
+   "bytes": 90000000,
+   "sha256": "d257ab0ab153031bb2a59232b97f9482e64cf78b836d1ee50cbbd0c28329f279"
+  },
+  {
+   "file": "FluxrExplains17_SpazaAirtime_hq.mp4.part05",
+   "bytes": 90000000,
+   "sha256": "acd476211d54033e04d40c223a35f7a49915a9aaa2d4ae2644ec78e683e99f5c"
+  },
+  {
+   "file": "FluxrExplains17_SpazaAirtime_hq.mp4.part06",
+   "bytes": 90000000,
+   "sha256": "9f5bf61da1f157a0c0360f58b6f8b81cb3d587f3f015db431d3a92e8a34786aa"
+  },
+  {
+   "file": "FluxrExplains17_SpazaAirtime_hq.mp4.part07",
+   "bytes": 90000000,
+   "sha256": "2018640b8a1b1a9a8cf21f4ecc944d48919e3c4e18782b28a014d3b162594d13"
+  },
+  {
+   "file": "FluxrExplains17_SpazaAirtime_hq.mp4.part08",
+   "bytes": 90000000,
+   "sha256": "38cfb099ba5d620ba3e2cb3591c29342435ffa8dbd567f635f8741c6f737fcbc"
+  },
+  {
+   "file": "FluxrExplains17_SpazaAirtime_hq.mp4.part09",
+   "bytes": 90000000,
+   "sha256": "f71f3a6b2e7ae8801ddcb6b1b7fe1f424d2b824ec3700c48b6ad6dded4bbe554"
+  },
+  {
+   "file": "FluxrExplains17_SpazaAirtime_hq.mp4.part10",
+   "bytes": 90000000,
+   "sha256": "ff4aafbe274a1a6b31837451803184ff6bb2be6800177dae2b530f40284091ec"
+  },
+  {
+   "file": "FluxrExplains17_SpazaAirtime_hq.mp4.part11",
+   "bytes": 90000000,
+   "sha256": "4d6e358d2ccc95ca0b3d134d64a225cee05ff3c57e612d33dedac31cc32f0718"
+  },
+  {
+   "file": "FluxrExplains17_SpazaAirtime_hq.mp4.part12",
+   "bytes": 16185538,
+   "sha256": "354f6f4374cbb4ec584d2ce66881e4f1935f428959a1c2d88778f26c4ff2e4b9"
+  }
+ ],
+ "metricool_post_id": "468425216",
+ "brand": "7157206",
+ "dest": "youtube",
+ "uploaded": false
+}
