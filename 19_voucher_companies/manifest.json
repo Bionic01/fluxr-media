@@ -1,0 +1,66 @@
+{
+ "name": "FluxrExplains19_VoucherCompanies_hq.mp4",
+ "bytes": 982435485,
+ "sha256": "7c67d87b73c6cf830dc9d2e415505ebeccc81cf2290174d05ce0323b5c36c9e4",
+ "parts": [
+  {
+   "file": "FluxrExplains19_VoucherCompanies_hq.mp4.part00",
+   "bytes": 90000000,
+   "sha256": "512b1c9078ae3ccd90a7a3f1b4fab8d8e89e0e31b277e32bbe2a10177ce1339f"
+  },
+  {
+   "file": "FluxrExplains19_VoucherCompanies_hq.mp4.part01",
+   "bytes": 90000000,
+   "sha256": "407deea7824ed56e8b3cabc184f9c6383f0d791084bb1dbd1fa2b16004cee2d0"
+  },
+  {
+   "file": "FluxrExplains19_VoucherCompanies_hq.mp4.part02",
+   "bytes": 90000000,
+   "sha256": "0aac95f5edcd82bd05704e8d10748b4762454b4e47e0059f7942226cf272f47b"
+  },
+  {
+   "file": "FluxrExplains19_VoucherCompanies_hq.mp4.part03",
+   "bytes": 90000000,
+   "sha256": "c10594362aa04d1e534604e9fa06d86ef7a0b47bee13b0000eb7511d5aaecb25"
+  },
+  {
+   "file": "FluxrExplains19_VoucherCompanies_hq.mp4.part04",
+   "bytes": 90000000,
+   "sha256": "db9b5828c3d19b0df981cf70e31ebf4d34bbe2484395d51cbc1ab0cdde9a0afb"
+  },
+  {
+   "file": "FluxrExplains19_VoucherCompanies_hq.mp4.part05",
+   "bytes": 90000000,
+   "sha256": "db458014dd21bc48463152fabe13c9a75b028a9273b7aa88d842fe3dd0515206"
+  },
+  {
+   "file": "FluxrExplains19_VoucherCompanies_hq.mp4.part06",
+   "bytes": 90000000,
+   "sha256": "688dc67be541f3ec40d0eebee84ea4cdb2e3cf64dab922cd704994f5054d293e"
+  },
+  {
+   "file": "FluxrExplains19_VoucherCompanies_hq.mp4.part07",
+   "bytes": 90000000,
+   "sha256": "b2cbebc9257e653d24b61b9ff39ce0d236cf1029ad281c6102f302028f52ab77"
+  },
+  {
+   "file": "FluxrExplains19_VoucherCompanies_hq.mp4.part08",
+   "bytes": 90000000,
+   "sha256": "3a40060b3c52bb3d316bd48c1391390dea1f31b7d46b54443c071b90b1c64500"
+  },
+  {
+   "file": "FluxrExplains19_VoucherCompanies_hq.mp4.part09",
+   "bytes": 90000000,
+   "sha256": "91661b0cbd42f023373183f4e651b644d3c53c930b31637670751b44c5a6871f"
+  },
+  {
+   "file": "FluxrExplains19_VoucherCompanies_hq.mp4.part10",
+   "bytes": 82435485,
+   "sha256": "40dc24d7bc09347bdf2e5cc5c21c453da03efa35ce030c6093570c57e63691af"
+  }
+ ],
+ "metricool_post_id": "475088523",
+ "brand": "7157206",
+ "dest": "youtube",
+ "uploaded": false
+}
