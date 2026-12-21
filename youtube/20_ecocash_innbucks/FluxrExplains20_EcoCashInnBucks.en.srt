@@ -1,0 +1,607 @@
+1
+00:00:00,250 --> 00:00:02,090
+Harare, Christmas Eve.
+
+2
+00:00:02,730 --> 00:00:06,090
+Rumbi pays for her groceries
+with a twenty-dollar note.
+
+3
+00:00:06,170 --> 00:00:08,410
+Her change is sixty cents.
+
+4
+00:00:08,450 --> 00:00:10,650
+And there are no coins in the till.
+
+5
+00:00:10,910 --> 00:00:13,790
+So, EcoCash or InnBucks?
+
+6
+00:00:13,830 --> 00:00:18,750
+The short answer: EcoCash was
+built to move money between phones.
+
+7
+00:00:18,830 --> 00:00:21,710
+InnBucks was built to
+give you your change.
+
+8
+00:00:21,830 --> 00:00:26,350
+And now they're both racing
+for the same thing: your cash.
+
+9
+00:00:26,780 --> 00:00:28,860
+One of them came from a phone network,
+
+10
+00:00:28,940 --> 00:00:32,940
+and once carried almost every
+mobile payment in Zimbabwe.
+
+11
+00:00:33,020 --> 00:00:37,020
+The other came from a chicken shop,
+and was shut down for four months,
+
+12
+00:00:37,180 --> 00:00:39,340
+before it came back as a bank.
+
+13
+00:00:39,420 --> 00:00:43,260
+And from next year, a new
+system plans to connect them.
+
+14
+00:00:43,380 --> 00:00:47,420
+So how do they really work,
+and where is this race going?
+
+15
+00:00:48,720 --> 00:00:51,440
+Rumbi's brother Tapiwa
+works in Johannesburg.
+
+16
+00:00:51,920 --> 00:00:56,800
+This Christmas he's sending two things:
+money for the table, and airtime,
+
+17
+00:00:56,880 --> 00:00:58,760
+so the whole family can call.
+
+18
+00:00:59,040 --> 00:01:03,440
+That second one is what Fluxr,
+our own service, does from South Africa.
+
+19
+00:01:03,840 --> 00:01:09,280
+More on that later. Back in Harare,
+Rumbi lives between two currencies:
+
+20
+00:01:09,360 --> 00:01:12,240
+the US dollar, and Zimbabwe's own ZiG.
+
+21
+00:01:12,800 --> 00:01:14,640
+Dollar notes are easy to find.
+
+22
+00:01:15,040 --> 00:01:17,040
+Small dollar change is not.
+
+23
+00:01:17,280 --> 00:01:21,760
+So shops have handed out sweets,
+gum, or a paper voucher instead.
+
+24
+00:01:22,080 --> 00:01:24,240
+And money keeps coming in.
+
+25
+00:01:24,320 --> 00:01:26,400
+In the first ten months of this year,
+
+26
+00:01:26,480 --> 00:01:31,520
+Zimbabweans abroad sent home two
+point seven four billion US dollars.
+
+27
+00:01:31,600 --> 00:01:34,720
+That's already more than
+in all of last year.
+
+28
+00:01:34,800 --> 00:01:38,240
+Once it lands, a lot of it moves by phone.
+
+29
+00:01:38,400 --> 00:01:39,380
+Early this year,
+
+30
+00:01:39,400 --> 00:01:44,720
+nearly nine out of every ten electronic
+payments in Zimbabwe were mobile money.
+
+31
+00:01:44,800 --> 00:01:47,560
+So the wallet you pick really matters.
+
+32
+00:01:49,300 --> 00:01:51,740
+Part one: the phone wallet.
+
+33
+00:01:52,680 --> 00:01:55,880
+EcoCash launched in
+September twenty eleven.
+
+34
+00:01:55,920 --> 00:02:00,280
+The company behind it is Econet,
+Zimbabwe's biggest mobile network.
+
+35
+00:02:00,760 --> 00:02:03,520
+You didn't need a bank
+account, or a smartphone.
+
+36
+00:02:03,720 --> 00:02:08,280
+You dialled a short code, typed in
+a phone number, and the money moved.
+
+37
+00:02:08,320 --> 00:02:10,600
+The real trick was the agent.
+
+38
+00:02:10,680 --> 00:02:15,720
+A person at a table, or in a small shop,
+who turns cash into phone money,
+
+39
+00:02:15,800 --> 00:02:18,040
+and phone money back into cash.
+
+40
+00:02:18,160 --> 00:02:20,280
+A human cash machine.
+
+41
+00:02:20,400 --> 00:02:24,520
+It took off. One million
+users in about six months.
+
+42
+00:02:24,600 --> 00:02:26,320
+By early twenty nineteen,
+
+43
+00:02:26,360 --> 00:02:31,080
+the regulator counted about ninety-five
+percent of all mobile money customers on
+
+44
+00:02:31,160 --> 00:02:32,520
+EcoCash.
+
+45
+00:02:33,200 --> 00:02:36,800
+Then came the crash.
+In June twenty twenty,
+
+46
+00:02:36,840 --> 00:02:39,360
+the authorities suspended agent lines,
+
+47
+00:02:39,400 --> 00:02:43,267
+saying mobile money was fuelling
+the black market in currency.
+
+48
+00:02:43,293 --> 00:02:44,893
+The wallet still worked.
+
+49
+00:02:44,947 --> 00:02:48,400
+But the easiest way to
+turn it into cash was gone.
+
+50
+00:02:48,440 --> 00:02:50,600
+It took years to come back.
+
+51
+00:02:50,680 --> 00:02:55,693
+In twenty twenty-two, selected agents
+were allowed to handle US dollars again.
+
+52
+00:02:55,747 --> 00:03:01,360
+And this August, Econet said it wanted
+fifteen thousand more agents by Christmas.
+
+53
+00:03:01,400 --> 00:03:04,520
+We couldn't find a count
+of how many have opened.
+
+54
+00:03:05,811 --> 00:03:08,371
+Part two: the change wallet.
+
+55
+00:03:09,171 --> 00:03:10,611
+Now, the chicken shop.
+
+56
+00:03:11,171 --> 00:03:15,411
+Simbisa Brands runs Chicken Inn,
+and hundreds of other counters.
+
+57
+00:03:15,891 --> 00:03:20,771
+Customers paid with dollar notes,
+and the tills had no small change.
+
+58
+00:03:20,851 --> 00:03:24,931
+So in late twenty twenty-one,
+Simbisa launched InnBucks.
+
+59
+00:03:25,571 --> 00:03:28,211
+One InnBuck was worth one US dollar.
+
+60
+00:03:28,771 --> 00:03:33,091
+Instead of coins, your change went
+onto your phone, for your next meal.
+
+61
+00:03:33,811 --> 00:03:35,971
+Then people did something clever.
+
+62
+00:03:36,211 --> 00:03:38,331
+They started sending it to each other.
+
+63
+00:03:38,611 --> 00:03:42,531
+A loyalty card had quietly
+become a money service.
+
+64
+00:03:42,611 --> 00:03:44,851
+And that needs a licence.
+
+65
+00:03:44,931 --> 00:03:49,891
+In April twenty twenty-two, the Reserve
+Bank of Zimbabwe ordered it to stop,
+
+66
+00:03:49,971 --> 00:03:53,731
+saying the service had not
+been regularised as directed.
+
+67
+00:03:53,811 --> 00:03:58,291
+Customers were given thirty days to
+spend their balance, or take it out.
+
+68
+00:03:58,371 --> 00:04:01,411
+For a while, it looked like the end.
+
+69
+00:04:01,491 --> 00:04:04,371
+Four months later, InnBucks was back,
+
+70
+00:04:04,451 --> 00:04:07,811
+this time under a registered
+microfinance bank.
+
+71
+00:04:08,051 --> 00:04:10,851
+Today it's called InnBucks MicroBank.
+
+72
+00:04:11,171 --> 00:04:14,851
+In the second half of last
+year, its profit tripled.
+
+73
+00:04:14,931 --> 00:04:19,251
+But the money sitting in its
+wallets fell by thirty-five percent.
+
+74
+00:04:19,331 --> 00:04:21,811
+So one wallet needs agents.
+
+75
+00:04:21,891 --> 00:04:23,811
+The other needs tills.
+
+76
+00:04:23,891 --> 00:04:27,091
+And this year, they started
+fighting over the same thing.
+
+77
+00:04:27,651 --> 00:04:28,651
+What is it?
+
+78
+00:04:29,171 --> 00:04:31,171
+Right after a quick word from us.
+
+79
+00:04:32,391 --> 00:04:34,231
+In South Africa, like Tapiwa?
+
+80
+00:04:34,711 --> 00:04:37,351
+You don't need a bank
+account to send airtime home.
+
+81
+00:04:37,831 --> 00:04:42,431
+Buy a voucher at your local
+store: 1Voucher, OTT Voucher,
+
+82
+00:04:42,631 --> 00:04:46,951
+Blu Voucher, FNB Voucher or 4ALL Voucher.
+
+83
+00:04:47,111 --> 00:04:50,951
+Then pick your way.
+On any phone, with no data,
+
+84
+00:04:51,031 --> 00:04:56,231
+dial star one three zero,
+star three one zero two six, star,
+
+85
+00:04:56,311 --> 00:04:58,391
+your voucher PIN, hash.
+
+86
+00:04:58,471 --> 00:05:02,871
+Send airtime and data to family
+back home, like Rumbi in Harare,
+
+87
+00:05:02,951 --> 00:05:06,311
+or top up your own phone
+here in South Africa.
+
+88
+00:05:06,431 --> 00:05:10,631
+Or open the Fluxr app, and redeem
+the voucher into your wallet.
+
+89
+00:05:10,711 --> 00:05:16,191
+Then buy airtime and data, here or back
+home, pay for electricity and bills,
+
+90
+00:05:16,231 --> 00:05:19,431
+or use Call Home to hear her voice.
+
+91
+00:05:19,511 --> 00:05:21,911
+Get Fluxr on Google Play.
+
+92
+00:05:22,291 --> 00:05:24,051
+Now, back to the race.
+
+93
+00:05:25,005 --> 00:05:28,005
+Part three: the race for cash.
+
+94
+00:05:28,825 --> 00:05:33,785
+At Christmas, a wallet is only as good
+as the place where you can empty it.
+
+95
+00:05:33,865 --> 00:05:35,705
+EcoCash has its agents,
+
+96
+00:05:35,785 --> 00:05:40,265
+and this year it opened withdrawals
+at a bank's cash machines too.
+
+97
+00:05:40,345 --> 00:05:45,785
+Econet reported EcoCash transactions
+up thirty-six percent late last year.
+
+98
+00:05:45,865 --> 00:05:48,185
+InnBucks has the food counters.
+
+99
+00:05:48,225 --> 00:05:52,745
+Mama Money, which sends money from South
+Africa straight into InnBucks wallets,
+
+100
+00:05:52,825 --> 00:05:57,545
+lists more than three hundred and thirty
+of those stores as cash-out points.
+
+101
+00:05:57,625 --> 00:06:01,025
+InnBucks is also building
+its own cash machines.
+
+102
+00:06:01,065 --> 00:06:05,465
+In July, ten were running,
+with seventy-eight more planned.
+
+103
+00:06:05,505 --> 00:06:09,345
+And in October, it said other
+banks' cards would work in them too,
+
+104
+00:06:09,385 --> 00:06:12,505
+through Zimswitch,
+the national payments switch.
+
+105
+00:06:12,585 --> 00:06:16,265
+A newer wallet, O'mari,
+is in the race too.
+
+106
+00:06:16,345 --> 00:06:18,225
+Then there's the price.
+
+107
+00:06:18,265 --> 00:06:22,105
+In May, InnBucks scrapped
+its fixed monthly fee.
+
+108
+00:06:22,185 --> 00:06:24,865
+Now you pay only when you use it.
+
+109
+00:06:24,905 --> 00:06:27,185
+And there's a tax on sending.
+
+110
+00:06:27,225 --> 00:06:30,625
+On a hundred US dollars,
+it's two dollars today.
+
+111
+00:06:30,665 --> 00:06:36,225
+Parliament has now approved a cut, to one
+dollar seventy-five, planned for January.
+
+112
+00:06:36,765 --> 00:06:39,592
+But the biggest change is still coming.
+
+113
+00:06:39,618 --> 00:06:41,298
+On the twentieth of December,
+
+114
+00:06:41,352 --> 00:06:46,045
+EcoCash said it will open its platform to
+banks and other companies by the middle of
+
+115
+00:06:46,205 --> 00:06:51,205
+twenty twenty-seven. And the Reserve
+Bank is planning one shared network.
+
+116
+00:06:51,245 --> 00:06:55,685
+You'd send money from any bank or
+wallet, using just a phone number.
+
+117
+00:06:55,725 --> 00:07:01,085
+The rollout is meant to start in January,
+with the first public service in June.
+
+118
+00:07:02,405 --> 00:07:04,805
+So, EcoCash or InnBucks?
+
+119
+00:07:04,885 --> 00:07:07,245
+They solve two different problems.
+
+120
+00:07:07,285 --> 00:07:10,205
+EcoCash moves money from phone to phone.
+
+121
+00:07:10,245 --> 00:07:13,045
+InnBucks catches the change at the till.
+
+122
+00:07:13,125 --> 00:07:16,365
+So before you choose, ask three things.
+
+123
+00:07:16,405 --> 00:07:19,645
+Who am I paying? Where will I cash out?
+
+124
+00:07:19,685 --> 00:07:22,045
+And what does it cost today?
+
+125
+00:07:22,085 --> 00:07:26,938
+Soon, with one shared network,
+it may not matter which one you have.
+
+126
+00:07:26,992 --> 00:07:28,725
+And Rumbi's sixty cents?
+
+127
+00:07:28,805 --> 00:07:32,645
+It's on her phone. Then
+her phone buzzes again.
+
+128
+00:07:32,725 --> 00:07:34,645
+Airtime, from Tapiwa.
+
+129
+00:07:34,925 --> 00:07:38,225
+Christmas can start. In South Africa?
+
+130
+00:07:38,265 --> 00:07:43,545
+Turn a voucher into airtime for home
+with Fluxr: dial star one three zero,
+
+131
+00:07:43,625 --> 00:07:48,625
+star three one zero two six,
+star, your PIN, hash.
+
+132
+00:07:48,665 --> 00:07:51,825
+Or use the Fluxr app, on Google Play.
+
+133
+00:07:51,865 --> 00:07:53,985
+Which wallet does your family use?
+
+134
+00:07:54,025 --> 00:07:57,145
+Tell us in the comments,
+and subscribe for the next story.
+
