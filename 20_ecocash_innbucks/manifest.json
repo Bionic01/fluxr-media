@@ -1,0 +1,71 @@
+{
+ "name": "FluxrExplains20_EcoCashInnBucks_hq.mp4",
+ "bytes": 1001611086,
+ "sha256": "d9b8be2862924a75aaaa91f738b17c6b03075eef9fe0ad29ce24d46703bfff9b",
+ "parts": [
+  {
+   "file": "FluxrExplains20_EcoCashInnBucks_hq.mp4.part00",
+   "bytes": 90000000,
+   "sha256": "83882f808b0a52341e63bc9fa6d5b17c46f1f189779cd372fa039a5b8d932199"
+  },
+  {
+   "file": "FluxrExplains20_EcoCashInnBucks_hq.mp4.part01",
+   "bytes": 90000000,
+   "sha256": "c11dcd309cf6c9da6db06730a96278976169b32af56bfd86a5c6eabd0912f186"
+  },
+  {
+   "file": "FluxrExplains20_EcoCashInnBucks_hq.mp4.part02",
+   "bytes": 90000000,
+   "sha256": "5cd5ad51f1895997c47d9cdca2c9aa1fa1390b3926fb9eec8615c87e6d19f1f8"
+  },
+  {
+   "file": "FluxrExplains20_EcoCashInnBucks_hq.mp4.part03",
+   "bytes": 90000000,
+   "sha256": "35b3a601236c7721525e3314f04efc430e051d26b31e5b9d7dce6f52a83308ae"
+  },
+  {
+   "file": "FluxrExplains20_EcoCashInnBucks_hq.mp4.part04",
+   "bytes": 90000000,
+   "sha256": "35336a45cf136f4047fc1f04f159f4139f79e8e9e56faaa41142a831f8049e6c"
+  },
+  {
+   "file": "FluxrExplains20_EcoCashInnBucks_hq.mp4.part05",
+   "bytes": 90000000,
+   "sha256": "bffbf14b1846de081af296d6edf30557c82f823f4a3c181004d7530c40aecd5d"
+  },
+  {
+   "file": "FluxrExplains20_EcoCashInnBucks_hq.mp4.part06",
+   "bytes": 90000000,
+   "sha256": "e15621e943c7505d6059f816cfcc0ac53810e45fa3c10b0860b5ff3cead0b812"
+  },
+  {
+   "file": "FluxrExplains20_EcoCashInnBucks_hq.mp4.part07",
+   "bytes": 90000000,
+   "sha256": "4252fec67cadc8bac16a5d6d6d41b8de9a7b51d2bc7f1fd5c752fe907c3ec435"
+  },
+  {
+   "file": "FluxrExplains20_EcoCashInnBucks_hq.mp4.part08",
+   "bytes": 90000000,
+   "sha256": "25362a8d1251053e3f9ef12dfd22f441fc1aeffadfe3bd58e6a6192c68ab985e"
+  },
+  {
+   "file": "FluxrExplains20_EcoCashInnBucks_hq.mp4.part09",
+   "bytes": 90000000,
+   "sha256": "0361f435317584c7e11214b1cdb690999b9a24019c970a7a598d902545717e60"
+  },
+  {
+   "file": "FluxrExplains20_EcoCashInnBucks_hq.mp4.part10",
+   "bytes": 90000000,
+   "sha256": "416c7ae22093922f1fa284ab1bf6fac81b1e26831409c6dce52b21aa99518f89"
+  },
+  {
+   "file": "FluxrExplains20_EcoCashInnBucks_hq.mp4.part11",
+   "bytes": 11611086,
+   "sha256": "340715693865e68a20048f60b6c5ef2d9d2977dfde0ddb73b491fba3a05a63b1"
+  }
+ ],
+ "metricool_post_id": "479310986",
+ "brand": "7157206",
+ "dest": "youtube",
+ "uploaded": false
+}
