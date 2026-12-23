@@ -1,0 +1,76 @@
+{
+ "name": "FluxrExplains21_EthioSafaricom_hq.mp4",
+ "bytes": 1107002678,
+ "sha256": "ec3e8f05df1c5999f53a2374b7cc0f3be9745ffe76da83a3eaed27d430b0f54e",
+ "parts": [
+  {
+   "file": "FluxrExplains21_EthioSafaricom_hq.mp4.part00",
+   "bytes": 90000000,
+   "sha256": "044d4872ded2fc7d0079d44743d6bdda42c5163fb1eec364e08fd4a11f3f6da1"
+  },
+  {
+   "file": "FluxrExplains21_EthioSafaricom_hq.mp4.part01",
+   "bytes": 90000000,
+   "sha256": "c5309498feec45e1b13eacc2bbcd96872ea398c9420caa808d00745ae9e79857"
+  },
+  {
+   "file": "FluxrExplains21_EthioSafaricom_hq.mp4.part02",
+   "bytes": 90000000,
+   "sha256": "873e057f607bd186bc71521c9a41d3cbdd716c35320e2f0236528fb01e197d59"
+  },
+  {
+   "file": "FluxrExplains21_EthioSafaricom_hq.mp4.part03",
+   "bytes": 90000000,
+   "sha256": "90ca9e5a2ae063777c458cd42a5cf0a82826ddc4d6f37c97ed7095fe0fab2968"
+  },
+  {
+   "file": "FluxrExplains21_EthioSafaricom_hq.mp4.part04",
+   "bytes": 90000000,
+   "sha256": "181711e514f1286ba1866425041b59cbce0eba75f574625f302ac2759e93f6da"
+  },
+  {
+   "file": "FluxrExplains21_EthioSafaricom_hq.mp4.part05",
+   "bytes": 90000000,
+   "sha256": "f4e3fe176ade2ddc7fc6b37f9b22d2566a8de8676003b0755a4c0c364b9baf81"
+  },
+  {
+   "file": "FluxrExplains21_EthioSafaricom_hq.mp4.part06",
+   "bytes": 90000000,
+   "sha256": "14c6c189b381fbdbb75a4e5bb3300f4582deaa7ba1fd96cdff9ed38cb645c641"
+  },
+  {
+   "file": "FluxrExplains21_EthioSafaricom_hq.mp4.part07",
+   "bytes": 90000000,
+   "sha256": "d23871f658d892784ec1567482a2e0fd3b77932c97c58a31becbec1b035c4a26"
+  },
+  {
+   "file": "FluxrExplains21_EthioSafaricom_hq.mp4.part08",
+   "bytes": 90000000,
+   "sha256": "84206de5b9511c1daa33c26843391e83e84d2b6d7d11cfb593fa232abf254a2a"
+  },
+  {
+   "file": "FluxrExplains21_EthioSafaricom_hq.mp4.part09",
+   "bytes": 90000000,
+   "sha256": "488889849d89cce7705698255d151e0cd767cc8f42cb5372bbd5e5e355672616"
+  },
+  {
+   "file": "FluxrExplains21_EthioSafaricom_hq.mp4.part10",
+   "bytes": 90000000,
+   "sha256": "fdd68fbd002bd0e2a758d5e00047bbea65f1cc28e4b8fc990544ce40cfc6032d"
+  },
+  {
+   "file": "FluxrExplains21_EthioSafaricom_hq.mp4.part11",
+   "bytes": 90000000,
+   "sha256": "960d9fdbbeec058abc3f49b91a6b0e83bcd70ec6c653c8862c605b6e095f201a"
+  },
+  {
+   "file": "FluxrExplains21_EthioSafaricom_hq.mp4.part12",
+   "bytes": 27002678,
+   "sha256": "c029a1ae3d9a764f8b2312fcd3ec4c628f4e57deecf023c9ee35844c2eb30173"
+  }
+ ],
+ "metricool_post_id": "483114330",
+ "brand": "7157206",
+ "dest": "youtube",
+ "uploaded": false
+}
