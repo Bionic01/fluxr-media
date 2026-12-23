@@ -1,0 +1,635 @@
+1
+00:00:00,250 --> 00:00:02,090
+Until twenty twenty-two,
+
+2
+00:00:02,250 --> 00:00:06,970
+about a hundred and twenty million people
+in Ethiopia had one choice of phone
+
+3
+00:00:07,050 --> 00:00:11,370
+network. One. Every SIM card, every call,
+
+4
+00:00:11,450 --> 00:00:15,930
+every bundle came from the state's
+own company: Ethio Telecom.
+
+5
+00:00:17,000 --> 00:00:19,080
+Then a newcomer arrived.
+
+6
+00:00:19,320 --> 00:00:22,600
+Safaricom, the Kenyan
+company behind M-Pesa.
+
+7
+00:00:23,240 --> 00:00:27,240
+So, Ethio Telecom or
+Safaricom: who's winning?
+
+8
+00:00:27,800 --> 00:00:32,200
+The short answer: Ethio Telecom
+is still about six times bigger.
+
+9
+00:00:32,760 --> 00:00:38,080
+But Safaricom is growing faster,
+and it changed what the old giant does.
+
+10
+00:00:38,740 --> 00:00:43,460
+One side paid eight hundred and
+fifty million dollars just to get in.
+
+11
+00:00:43,540 --> 00:00:48,740
+The other launched a money app eleven
+days before the door even opened.
+
+12
+00:00:48,820 --> 00:00:52,900
+And today, the fight is
+about two things: your phone,
+
+13
+00:00:52,980 --> 00:00:55,060
+and the money inside it.
+
+14
+00:00:55,140 --> 00:00:59,260
+So how did a closed market open,
+and who's really ahead?
+
+15
+00:01:00,700 --> 00:01:03,900
+Meet Hana. She lives in Addis Ababa.
+
+16
+00:01:03,980 --> 00:01:06,700
+Her brother Dawit works in Johannesburg.
+
+17
+00:01:06,780 --> 00:01:10,700
+When he wants his family to
+call him, he sends airtime home.
+
+18
+00:01:10,780 --> 00:01:16,060
+On Sundays, Hana puts him on speaker,
+so the whole family can hear his voice.
+
+19
+00:01:16,140 --> 00:01:21,260
+That's what Fluxr, our own service,
+does from South Africa, on both networks.
+
+20
+00:01:21,660 --> 00:01:27,660
+More on that later. For years, Hana's
+phone could only take one kind of SIM.
+
+21
+00:01:27,740 --> 00:01:31,180
+Ethio Telecom, owned by the
+government, had a monopoly.
+
+22
+00:01:31,740 --> 00:01:35,820
+No rival to push prices down,
+or to push the network further.
+
+23
+00:01:36,540 --> 00:01:40,300
+Then in twenty twenty-one,
+Ethiopia opened the door.
+
+24
+00:01:40,780 --> 00:01:44,300
+It put a new licence up for
+sale, to the highest bidder.
+
+25
+00:01:46,020 --> 00:01:48,180
+Part one: the open door.
+
+26
+00:01:49,300 --> 00:01:53,660
+In May twenty twenty-one,
+a group led by Safaricom won it.
+
+27
+00:01:53,940 --> 00:01:58,260
+With it came Vodacom,
+Vodafone, Japan's Sumitomo,
+
+28
+00:01:58,340 --> 00:02:00,580
+and a British development investor.
+
+29
+00:02:00,620 --> 00:02:04,900
+The price: eight hundred and
+fifty million US dollars.
+
+30
+00:02:04,980 --> 00:02:08,500
+The government said the deal would bring
+eight and a half billion dollars of
+
+31
+00:02:08,860 --> 00:02:11,060
+investment over ten years.
+
+32
+00:02:11,140 --> 00:02:16,980
+MTN bid too. Its six hundred million
+dollar offer was judged too low.
+
+33
+00:02:17,020 --> 00:02:20,660
+The licence was signed in
+July twenty twenty-one.
+
+34
+00:02:20,700 --> 00:02:23,140
+But a licence isn't a network.
+
+35
+00:02:23,180 --> 00:02:28,500
+Safaricom had to build one from
+nothing: towers, power, fibre,
+
+36
+00:02:28,580 --> 00:02:34,260
+and shops. The first launch date,
+in April twenty twenty-two, came and went.
+
+37
+00:02:34,820 --> 00:02:39,060
+Paid service finally started
+in October twenty twenty-two.
+
+38
+00:02:39,140 --> 00:02:41,220
+And Ethio Telecom didn't wait.
+
+39
+00:02:41,780 --> 00:02:46,900
+Eleven days before the licence award,
+on the eleventh of May twenty twenty-one,
+
+40
+00:02:46,940 --> 00:02:50,500
+it launched its own mobile
+money service: telebirr.
+
+41
+00:02:50,980 --> 00:02:54,900
+Ethiopia's prime minister
+praised how fast it went live.
+
+42
+00:02:56,046 --> 00:02:58,446
+Part two: the build-out.
+
+43
+00:02:59,326 --> 00:03:03,366
+Starting a network from zero
+is a race against the map.
+
+44
+00:03:03,726 --> 00:03:05,246
+By September this year,
+
+45
+00:03:05,326 --> 00:03:09,566
+Safaricom said it had more than
+three thousand five hundred sites,
+
+46
+00:03:09,646 --> 00:03:12,286
+reaching around sixty
+percent of the population.
+
+47
+00:03:13,006 --> 00:03:16,326
+Ethio Telecom had a head start of decades.
+
+48
+00:03:16,606 --> 00:03:18,046
+In its year to June,
+
+49
+00:03:18,126 --> 00:03:22,366
+it reported ten thousand six
+hundred and thirteen mobile sites,
+
+50
+00:03:22,446 --> 00:03:27,166
+four G in twelve hundred towns,
+and five G in thirty-three.
+
+51
+00:03:27,246 --> 00:03:29,166
+Customers followed the towers.
+
+52
+00:03:29,726 --> 00:03:34,526
+Safaricom had thirteen point six
+million active customers in March.
+
+53
+00:03:34,766 --> 00:03:38,126
+By September, it passed fifteen million.
+
+54
+00:03:38,206 --> 00:03:41,486
+Ethio Telecom reported
+ninety point one million.
+
+55
+00:03:41,966 --> 00:03:46,126
+Let's say that again:
+ninety million against fifteen.
+
+56
+00:03:46,446 --> 00:03:47,806
+That's the six to one.
+
+57
+00:03:48,446 --> 00:03:49,726
+But look at the direction.
+
+58
+00:03:50,286 --> 00:03:51,646
+In its year to March,
+
+59
+00:03:51,726 --> 00:03:55,846
+Safaricom's service revenue grew
+by a hundred and thirty percent.
+
+60
+00:03:56,126 --> 00:04:01,006
+By March, it had been funded with
+two point six billion US dollars.
+
+61
+00:04:01,166 --> 00:04:03,646
+It says it's approaching breakeven.
+
+62
+00:04:03,806 --> 00:04:08,166
+It's not there yet. So the
+network fight is about towers.
+
+63
+00:04:08,446 --> 00:04:10,286
+The next fight is bigger.
+
+64
+00:04:10,526 --> 00:04:13,166
+It's about the money inside the phone.
+
+65
+00:04:13,326 --> 00:04:16,366
+And here, Ethio Telecom moved first.
+
+66
+00:04:16,686 --> 00:04:20,766
+How far ahead is it? Right
+after a quick word from us.
+
+67
+00:04:21,846 --> 00:04:23,886
+In South Africa, like Dawit?
+
+68
+00:04:24,166 --> 00:04:27,806
+You don't need a bank account to
+send airtime home to Ethiopia.
+
+69
+00:04:28,086 --> 00:04:32,926
+Buy a voucher at your local
+store: 1Voucher, OTT Voucher,
+
+70
+00:04:33,126 --> 00:04:37,326
+Blu Voucher, FNB Voucher or 4ALL Voucher.
+
+71
+00:04:37,606 --> 00:04:41,686
+Then pick your way.
+On any phone, with no data,
+
+72
+00:04:41,846 --> 00:04:47,326
+dial star one three zero,
+star three one zero two six, star,
+
+73
+00:04:47,526 --> 00:04:49,486
+your voucher PIN, hash.
+
+74
+00:04:49,766 --> 00:04:53,286
+Enter Hana's number,
+starting with two five one.
+
+75
+00:04:53,446 --> 00:04:56,686
+It works on Ethio
+Telecom and on Safaricom.
+
+76
+00:04:56,966 --> 00:05:00,286
+Or top up your own phone
+here in South Africa.
+
+77
+00:05:00,566 --> 00:05:04,646
+Or open the Fluxr app, and redeem
+the voucher into your wallet.
+
+78
+00:05:04,966 --> 00:05:08,646
+Then buy airtime and data,
+here or back home,
+
+79
+00:05:09,046 --> 00:05:14,046
+pay for electricity and bills,
+or use Call Home to hear her voice.
+
+80
+00:05:14,326 --> 00:05:16,566
+Get Fluxr on Google Play.
+
+81
+00:05:17,266 --> 00:05:18,946
+Now, back to the money.
+
+82
+00:05:19,904 --> 00:05:22,424
+Part three: the money war.
+
+83
+00:05:23,264 --> 00:05:27,344
+telebirr grew fast.
+By April twenty twenty-two,
+
+84
+00:05:27,384 --> 00:05:30,424
+it had passed seventeen million users.
+
+85
+00:05:30,704 --> 00:05:32,464
+In the year to June this year,
+
+86
+00:05:32,544 --> 00:05:37,184
+Ethio Telecom counted sixty point
+six million telebirr subscribers.
+
+87
+00:05:37,424 --> 00:05:41,544
+On an average day, eleven
+billion birr moved through it.
+
+88
+00:05:41,824 --> 00:05:45,584
+Since launch, more than
+nine trillion birr.
+
+89
+00:05:45,624 --> 00:05:48,704
+Safaricom had to wait for its own licence.
+
+90
+00:05:48,784 --> 00:05:52,784
+M-Pesa went live in Ethiopia
+in August twenty twenty-three,
+
+91
+00:05:52,944 --> 00:05:55,184
+three months after it was approved.
+
+92
+00:05:55,264 --> 00:05:58,384
+You dial star seven three three hash.
+
+93
+00:05:58,464 --> 00:06:02,464
+By March this year, it had five
+point two million customers,
+
+94
+00:06:02,544 --> 00:06:04,624
+more than double a year earlier.
+
+95
+00:06:04,704 --> 00:06:08,144
+So telebirr is about twelve times bigger.
+
+96
+00:06:08,224 --> 00:06:10,624
+Why is M-Pesa growing at all?
+
+97
+00:06:10,704 --> 00:06:13,904
+Two reasons. In October
+twenty twenty-five,
+
+98
+00:06:13,984 --> 00:06:18,544
+M-Pesa was linked to EthSwitch,
+Ethiopia's national payment switch,
+
+99
+00:06:18,624 --> 00:06:21,744
+so money can move between
+M-Pesa and the banks.
+
+100
+00:06:21,984 --> 00:06:26,224
+And Safaricom keeps adding
+places to pay: hospitals,
+
+101
+00:06:26,304 --> 00:06:31,424
+with the Ministry of Health, fuel at a
+petrol station in Addis, and insurance.
+
+102
+00:06:31,984 --> 00:06:33,744
+Ethio Telecom answered too.
+
+103
+00:06:34,144 --> 00:06:39,024
+It says more than twenty-one million
+customers now use its digital credit and
+
+104
+00:06:39,104 --> 00:06:40,544
+microfinance services.
+
+105
+00:06:41,024 --> 00:06:43,344
+And in October twenty twenty-four,
+
+106
+00:06:43,424 --> 00:06:47,984
+Ethiopia offered ten percent of
+Ethio Telecom to its own citizens,
+
+107
+00:06:48,064 --> 00:06:50,544
+the first share sale in its history.
+
+108
+00:06:50,624 --> 00:06:55,744
+Reuters later reported that only about a
+tenth of the shares on offer were sold.
+
+109
+00:06:56,924 --> 00:07:00,124
+Part four: so who's winning?
+
+110
+00:07:00,604 --> 00:07:03,084
+On size, it's not close.
+
+111
+00:07:03,124 --> 00:07:07,644
+In its last year, Ethio Telecom's
+revenue rose thirty-three percent,
+
+112
+00:07:07,764 --> 00:07:11,244
+to two hundred and fifteen
+point eight billion birr.
+
+113
+00:07:11,324 --> 00:07:16,444
+It has the towns, the towers,
+and the money app most Ethiopians use.
+
+114
+00:07:16,524 --> 00:07:19,004
+On speed, it's Safaricom.
+
+115
+00:07:19,084 --> 00:07:24,204
+More customers every quarter, and a
+network that keeps reaching new towns.
+
+116
+00:07:24,244 --> 00:07:26,844
+And the real winner might be Hana.
+
+117
+00:07:26,964 --> 00:07:29,964
+Since twenty twenty-two, she can choose.
+
+118
+00:07:30,044 --> 00:07:35,004
+Two networks fighting for her SIM card,
+and two wallets fighting for her money.
+
+119
+00:07:35,084 --> 00:07:37,217
+Before, there was one.
+
+120
+00:07:37,271 --> 00:07:40,084
+For her, it shows up in small ways.
+
+121
+00:07:40,124 --> 00:07:42,284
+More towers in more towns.
+
+122
+00:07:42,324 --> 00:07:45,084
+Bundles from two companies to compare.
+
+123
+00:07:45,164 --> 00:07:49,684
+And two money apps on one phone,
+both chasing her business.
+
+124
+00:07:50,824 --> 00:07:54,024
+So, Ethio Telecom or Safaricom?
+
+125
+00:07:54,104 --> 00:07:58,544
+Ethio Telecom is the giant:
+about ninety million subscribers,
+
+126
+00:07:58,584 --> 00:08:01,584
+and telebirr in sixty million pockets.
+
+127
+00:08:01,624 --> 00:08:06,064
+Safaricom is the challenger:
+fifteen million, growing faster,
+
+128
+00:08:06,104 --> 00:08:11,224
+and still building. The door that opened
+in twenty twenty-one changed Ethiopia's
+
+129
+00:08:11,424 --> 00:08:12,824
+phones for good.
+
+130
+00:08:13,504 --> 00:08:16,064
+And Hana? Her phone buzzes.
+
+131
+00:08:16,144 --> 00:08:18,944
+Airtime, from Dawit, in Johannesburg.
+
+132
+00:08:19,024 --> 00:08:20,904
+She calls him straight back.
+
+133
+00:08:21,544 --> 00:08:25,864
+In South Africa? Send airtime
+home to Ethiopia with Fluxr:
+
+134
+00:08:25,944 --> 00:08:31,384
+dial star one three zero,
+star three one zero two six, star,
+
+135
+00:08:31,464 --> 00:08:36,144
+your PIN, hash. Or use the
+Fluxr app, on Google Play.
+
+136
+00:08:36,424 --> 00:08:38,664
+Which network does your family use?
+
+137
+00:08:38,744 --> 00:08:40,024
+Tell us in the comments.
+
+138
+00:08:40,344 --> 00:08:44,904
+Next time: why calls fail at
+midnight on New Year's Eve.
+
+139
+00:08:44,984 --> 00:08:47,064
+Subscribe, so you don't miss it.
+
