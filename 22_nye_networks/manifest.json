@@ -1,0 +1,71 @@
+{
+ "name": "FluxrExplains22_NYENetworks_hq.mp4",
+ "bytes": 1050558794,
+ "sha256": "f1cc8923a11bcbf4753d4224c9a7cd2c59e65ef77779000ff873d7a4b9bac8f3",
+ "parts": [
+  {
+   "file": "FluxrExplains22_NYENetworks_hq.mp4.part00",
+   "bytes": 90000000,
+   "sha256": "76d735b157164141c48a12ecec969e6654b8e1b258516b3e84c6e9474d0526d7"
+  },
+  {
+   "file": "FluxrExplains22_NYENetworks_hq.mp4.part01",
+   "bytes": 90000000,
+   "sha256": "4c0679a69e530d60cedb700fd60456b8b425bf01a722adab05739d6dae16a5c2"
+  },
+  {
+   "file": "FluxrExplains22_NYENetworks_hq.mp4.part02",
+   "bytes": 90000000,
+   "sha256": "84ef2bb84e37da52344c88fead063434404e44b97e061f86007d7eef0787f7bd"
+  },
+  {
+   "file": "FluxrExplains22_NYENetworks_hq.mp4.part03",
+   "bytes": 90000000,
+   "sha256": "8933fdedbc0d038d3fa0655eb89e6e2b477a357249fdb818fea02d9b6c745617"
+  },
+  {
+   "file": "FluxrExplains22_NYENetworks_hq.mp4.part04",
+   "bytes": 90000000,
+   "sha256": "fb2ca9f2104a4b924f6f799617d3fb566a300b9d89c65ffd081fe650f672eaf7"
+  },
+  {
+   "file": "FluxrExplains22_NYENetworks_hq.mp4.part05",
+   "bytes": 90000000,
+   "sha256": "de7de572c78e0fb2e03f693573994cb2718ca88bccf9b08499919b6e96520826"
+  },
+  {
+   "file": "FluxrExplains22_NYENetworks_hq.mp4.part06",
+   "bytes": 90000000,
+   "sha256": "0502369b2b7157a0e99d25ac99a279570688b93f4e53fad7234d27dfd5380004"
+  },
+  {
+   "file": "FluxrExplains22_NYENetworks_hq.mp4.part07",
+   "bytes": 90000000,
+   "sha256": "0f4afd2f29fc4dc98e3a30878aed863b7195cd90c49ae9ce497388f993514446"
+  },
+  {
+   "file": "FluxrExplains22_NYENetworks_hq.mp4.part08",
+   "bytes": 90000000,
+   "sha256": "d511978a7361a07428a5e0812956cc6445cfbce8067097c12ab4e48e94d95d0d"
+  },
+  {
+   "file": "FluxrExplains22_NYENetworks_hq.mp4.part09",
+   "bytes": 90000000,
+   "sha256": "a493023f71f3e8b709fe5f3bfdedca3a4bb327e8b59a0d490e3163b4f2ab1b8c"
+  },
+  {
+   "file": "FluxrExplains22_NYENetworks_hq.mp4.part10",
+   "bytes": 90000000,
+   "sha256": "a052e9f29ae3ee1bcdcb87674566c3fbb55bd856e1319a777e2f3f07aee5c9f8"
+  },
+  {
+   "file": "FluxrExplains22_NYENetworks_hq.mp4.part11",
+   "bytes": 60558794,
+   "sha256": "35757d8ae06ee3fe43a8d0def730a0177165669facbc751d9a063441f59e02c8"
+  }
+ ],
+ "metricool_post_id": "486020652",
+ "brand": "7157206",
+ "dest": "youtube",
+ "uploaded": false
+}
