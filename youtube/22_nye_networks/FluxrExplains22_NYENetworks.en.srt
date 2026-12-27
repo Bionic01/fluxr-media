@@ -1,0 +1,596 @@
+1
+00:00:00,250 --> 00:00:04,010
+Eleven fifty-nine at night,
+the thirty-first of December.
+
+2
+00:00:04,330 --> 00:00:09,290
+Kuda is standing at the V&A Waterfront
+in Cape Town, phone in hand.
+
+3
+00:00:09,610 --> 00:00:13,930
+In one minute, he's going to call
+his mother in Gweru, in Zimbabwe,
+
+4
+00:00:14,010 --> 00:00:15,690
+to wish her a happy New Year.
+
+5
+00:00:16,330 --> 00:00:19,290
+Ten. Nine. Fireworks.
+
+6
+00:00:19,530 --> 00:00:22,490
+He presses call. And nothing.
+
+7
+00:00:22,970 --> 00:00:25,850
+Network busy. He sends a text.
+
+8
+00:00:26,170 --> 00:00:28,450
+Nothing. He tries a video.
+
+9
+00:00:28,730 --> 00:00:33,890
+It spins. Here's the short
+answer: nothing is broken.
+
+10
+00:00:34,170 --> 00:00:36,970
+A phone network is built
+for a normal night.
+
+11
+00:00:37,050 --> 00:00:42,410
+And at midnight, millions of people
+do the same thing, in the same second.
+
+12
+00:00:42,490 --> 00:00:43,770
+In twenty nineteen,
+
+13
+00:00:43,850 --> 00:00:48,650
+WhatsApp said more than a hundred billion
+messages were sent on New Year's Eve.
+
+14
+00:00:48,770 --> 00:00:50,890
+Its biggest day ever.
+
+15
+00:00:50,970 --> 00:00:52,890
+But here's the strange part.
+
+16
+00:00:52,930 --> 00:00:58,330
+Kuda's call, his text and his
+video each fail in a different way.
+
+17
+00:00:58,410 --> 00:01:03,290
+Why? And what's the one simple
+move that beats all three?
+
+18
+00:01:03,370 --> 00:01:05,930
+Let's count down, minute by minute.
+
+19
+00:01:07,550 --> 00:01:10,870
+Ten minutes to midnight:
+the tower's secret.
+
+20
+00:01:11,230 --> 00:01:15,310
+Look up. That mast above
+the crowd is a cell site.
+
+21
+00:01:15,390 --> 00:01:20,430
+It covers a small area, a cell,
+like one tile in a honeycomb.
+
+22
+00:01:20,510 --> 00:01:24,430
+And every cell has only so
+many radio channels to share.
+
+23
+00:01:24,750 --> 00:01:26,670
+On a normal night, that's plenty.
+
+24
+00:01:27,230 --> 00:01:31,550
+People call at different times,
+hang up, and the channel is free again.
+
+25
+00:01:31,870 --> 00:01:36,910
+Networks are built for a normal
+busy hour, not for everyone at once.
+
+26
+00:01:37,230 --> 00:01:42,670
+Think of a stadium. It has enough gates
+for people to arrive over two hours.
+
+27
+00:01:42,750 --> 00:01:48,350
+Now imagine all fifty thousand fans leaving
+through the gates in the same second.
+
+28
+00:01:48,550 --> 00:01:52,270
+Engineers have a name for
+this: a mass call event.
+
+29
+00:01:52,390 --> 00:01:56,990
+So many calls in one place that
+some get blocked, or dropped.
+
+30
+00:01:57,070 --> 00:02:01,550
+New Year's Eve is the one that
+arrives every year, on time.
+
+31
+00:02:01,630 --> 00:02:07,470
+And Kuda shares his cell with thousands of
+people, all waiting for the same second.
+
+32
+00:02:08,450 --> 00:02:11,210
+Midnight: three things at once.
+
+33
+00:02:11,570 --> 00:02:13,610
+Zero. Happy New Year.
+
+34
+00:02:13,970 --> 00:02:16,370
+Let's follow Kuda's three tries.
+
+35
+00:02:16,570 --> 00:02:21,890
+First, the call. A voice call needs its
+own channel, for as long as it lasts.
+
+36
+00:02:22,450 --> 00:02:26,850
+Before it even rings, Kuda's phone
+has to ask the network for one,
+
+37
+00:02:26,930 --> 00:02:28,450
+on a small control channel.
+
+38
+00:02:29,010 --> 00:02:31,170
+It's like raising your
+hand in a classroom.
+
+39
+00:02:31,650 --> 00:02:34,690
+At midnight, thousands
+of hands go up together.
+
+40
+00:02:35,250 --> 00:02:40,810
+Some get a channel. The rest hear
+"network busy", or the call drops.
+
+41
+00:02:41,090 --> 00:02:45,810
+And one thing makes it worse, and most
+people miss it: the redial button.
+
+42
+00:02:46,450 --> 00:02:49,170
+Every retry is another hand in the air.
+
+43
+00:02:50,050 --> 00:02:56,050
+Second, the text. An SMS was designed to
+ride on the network's signalling paths,
+
+44
+00:02:56,090 --> 00:02:58,010
+in the gaps between calls.
+
+45
+00:02:58,290 --> 00:03:01,010
+But at midnight, there are no gaps.
+
+46
+00:03:01,090 --> 00:03:05,490
+So the network keeps the message in a
+message centre and tries again later.
+
+47
+00:03:05,810 --> 00:03:11,650
+Store, then forward. Like a queue at
+the taxi rank: it waits, then it goes.
+
+48
+00:03:11,730 --> 00:03:15,570
+That's why a happy New Year text
+can land at half past twelve.
+
+49
+00:03:16,050 --> 00:03:21,090
+A fun fact: the very first SMS,
+in December nineteen ninety-two,
+
+50
+00:03:21,210 --> 00:03:22,770
+said Merry Christmas.
+
+51
+00:03:23,410 --> 00:03:27,650
+Third, the video. Data
+travels a different road.
+
+52
+00:03:27,890 --> 00:03:31,490
+Nobody gets their own channel;
+everyone shares the pipe.
+
+53
+00:03:31,730 --> 00:03:33,610
+So it rarely says busy.
+
+54
+00:03:33,810 --> 00:03:36,370
+It just gets slower, and slower.
+
+55
+00:03:36,690 --> 00:03:40,930
+One study of New Year's Eve in big
+cities found that in half of them,
+
+56
+00:03:41,010 --> 00:03:45,810
+the slowest tenth of users could
+upload less than one megabit a second.
+
+57
+00:03:46,210 --> 00:03:48,610
+Almost impossible to send a video.
+
+58
+00:03:49,379 --> 00:03:52,179
+Five past midnight: the rush.
+
+59
+00:03:52,499 --> 00:03:57,219
+How big is the rush? South Africa
+has seen it for twenty years.
+
+60
+00:03:57,539 --> 00:04:00,019
+Over New Year in two thousand and five,
+
+61
+00:04:00,099 --> 00:04:03,459
+MTN said it carried sixty
+million text messages.
+
+62
+00:04:03,939 --> 00:04:06,619
+The year before, twenty-four million.
+
+63
+00:04:06,979 --> 00:04:10,299
+Cell C said its traffic
+peaked right at midnight.
+
+64
+00:04:10,579 --> 00:04:13,379
+Today, much of it has moved to apps.
+
+65
+00:04:13,699 --> 00:04:15,779
+On the first of January this year,
+
+66
+00:04:15,859 --> 00:04:21,179
+one European network counted almost five
+hundred texts a second around midnight.
+
+67
+00:04:21,459 --> 00:04:26,019
+Three times a normal midnight, even
+though people text less every year.
+
+68
+00:04:26,579 --> 00:04:32,139
+And on WhatsApp alone, that hundred
+billion messages, in one night.
+
+69
+00:04:32,579 --> 00:04:34,819
+So what do the networks do about it?
+
+70
+00:04:35,059 --> 00:04:37,939
+And what does it mean for
+the airtime you send home?
+
+71
+00:04:38,259 --> 00:04:40,179
+Right after a quick word from us.
+
+72
+00:04:41,379 --> 00:04:43,379
+In South Africa, like Kuda?
+
+73
+00:04:43,699 --> 00:04:48,979
+Here's a New Year's tip: send airtime
+and data home before the rush.
+
+74
+00:04:49,299 --> 00:04:54,099
+Buy a voucher at your local
+store: 1Voucher, OTT Voucher,
+
+75
+00:04:54,339 --> 00:04:58,699
+Blu Voucher, FNB Voucher
+or 4ALL Voucher.
+
+76
+00:04:58,979 --> 00:05:03,219
+Then pick your way.
+On any phone, with no data,
+
+77
+00:05:03,299 --> 00:05:08,739
+dial star one three zero,
+star three one zero two six, star,
+
+78
+00:05:08,899 --> 00:05:10,579
+your voucher PIN, hash.
+
+79
+00:05:11,139 --> 00:05:14,659
+Enter his mother's number,
+starting with two six three.
+
+80
+00:05:14,819 --> 00:05:17,699
+Or top up your own phone
+here in South Africa.
+
+81
+00:05:18,019 --> 00:05:22,059
+Or open the Fluxr app and redeem
+the voucher into your wallet.
+
+82
+00:05:22,339 --> 00:05:26,179
+Then buy airtime and data,
+here or back home,
+
+83
+00:05:26,259 --> 00:05:29,859
+pay for electricity and
+bills, or use Call Home.
+
+84
+00:05:30,419 --> 00:05:32,179
+Get Fluxr on Google Play.
+
+85
+00:05:32,899 --> 00:05:35,019
+Now, back to the networks.
+
+86
+00:05:36,359 --> 00:05:39,919
+Quarter past midnight:
+the networks get ready.
+
+87
+00:05:40,359 --> 00:05:42,679
+The networks know this night is coming.
+
+88
+00:05:42,919 --> 00:05:44,999
+So every December, they prepare.
+
+89
+00:05:45,719 --> 00:05:50,319
+This month, Vodacom said it put up six
+temporary holiday base stations in the
+
+90
+00:05:50,359 --> 00:05:53,799
+Western Cape, and thirty-seven new ones.
+
+91
+00:05:53,879 --> 00:05:57,559
+Two hundred and twenty-six
+sites got extra four G capacity.
+
+92
+00:05:58,199 --> 00:06:01,239
+And teams watch the network
+all through the season.
+
+93
+00:06:01,559 --> 00:06:05,079
+In KwaZulu-Natal, it listed
+thirty network projects,
+
+94
+00:06:05,159 --> 00:06:10,559
+including new batteries, because a
+tower with no power carries no calls.
+
+95
+00:06:10,919 --> 00:06:15,719
+Last December, MTN said it had
+boosted capacity at tourist hotspots,
+
+96
+00:06:15,759 --> 00:06:17,719
+and was watching traffic more closely.
+
+97
+00:06:18,519 --> 00:06:21,599
+Cell C and Telkom run into the same maths.
+
+98
+00:06:21,879 --> 00:06:23,759
+Every network has a limit.
+
+99
+00:06:24,039 --> 00:06:28,599
+But even a bigger network is built
+for most nights, not for one second.
+
+100
+00:06:29,159 --> 00:06:32,119
+So at midnight, someone still waits.
+
+101
+00:06:32,990 --> 00:06:37,030
+Twenty past midnight:
+the code that can't wait.
+
+102
+00:06:37,470 --> 00:06:42,670
+So what about USSD, the star and
+hash codes that work on any phone?
+
+103
+00:06:43,310 --> 00:06:45,590
+USSD is different again.
+
+104
+00:06:45,870 --> 00:06:50,670
+Unlike an SMS, it opens a live
+session between you and the network.
+
+105
+00:06:50,830 --> 00:06:52,510
+A real-time conversation.
+
+106
+00:06:52,990 --> 00:06:54,990
+That makes it fast on a normal night.
+
+107
+00:06:55,390 --> 00:06:58,030
+But there's no message
+centre keeping it for later.
+
+108
+00:06:58,270 --> 00:07:02,270
+If the network is too busy at that
+moment, the session just ends,
+
+109
+00:07:02,310 --> 00:07:06,990
+and you dial again. We use
+USSD every day at Fluxr,
+
+110
+00:07:07,070 --> 00:07:09,950
+and that's why our tip for
+the thirty-first is simple.
+
+111
+00:07:10,430 --> 00:07:12,110
+Don't wait for midnight.
+
+112
+00:07:12,350 --> 00:07:16,350
+Send the airtime and data home in
+the afternoon, or the day before.
+
+113
+00:07:16,830 --> 00:07:20,110
+Then, at midnight,
+your family already has it.
+
+114
+00:07:21,730 --> 00:07:25,090
+So why do calls fail at
+midnight on New Year's Eve?
+
+115
+00:07:25,570 --> 00:07:29,890
+Not because something breaks,
+but because everyone asks at once.
+
+116
+00:07:30,130 --> 00:07:33,490
+A call needs its own channel,
+and there aren't enough.
+
+117
+00:07:33,730 --> 00:07:36,450
+A text waits in a queue and lands late.
+
+118
+00:07:36,930 --> 00:07:39,650
+Data shares one pipe and slows down.
+
+119
+00:07:40,050 --> 00:07:43,970
+And USSD needs a live
+session, so do it early.
+
+120
+00:07:44,610 --> 00:07:48,410
+And Kuda? At twelve twenty-five,
+his phone rings.
+
+121
+00:07:48,610 --> 00:07:52,290
+It's his mother. She got the
+airtime he sent that afternoon,
+
+122
+00:07:52,370 --> 00:07:54,210
+and she called him first.
+
+123
+00:07:54,610 --> 00:07:59,650
+In South Africa? Send airtime
+and data home early with Fluxr:
+
+124
+00:07:59,730 --> 00:08:05,170
+dial star one three zero,
+star three one zero two six, star,
+
+125
+00:08:05,290 --> 00:08:09,930
+your PIN, hash. Or use the
+Fluxr app, on Google Play.
+
+126
+00:08:10,290 --> 00:08:12,250
+Did your call go through last New Year?
+
+127
+00:08:12,450 --> 00:08:13,930
+Tell us in the comments.
+
+128
+00:08:14,290 --> 00:08:18,290
+Next time: why January feels
+like the longest month.
+
+129
+00:08:18,530 --> 00:08:20,530
+Subscribe, so you don't miss it.
+
