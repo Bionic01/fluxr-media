@@ -1,0 +1,71 @@
+{
+ "name": "FluxrExplains23_AirtelTNM_hq.mp4",
+ "bytes": 1058591286,
+ "sha256": "37c51acc169513cf00fe7735556e1982723b0f3efbfefc6cbd87dd9b7e90bee1",
+ "parts": [
+  {
+   "file": "FluxrExplains23_AirtelTNM_hq.mp4.part00",
+   "bytes": 90000000,
+   "sha256": "fd723c76c1d12d259b04079c988c355f7a6cf202f86c82550036cb8d91425c98"
+  },
+  {
+   "file": "FluxrExplains23_AirtelTNM_hq.mp4.part01",
+   "bytes": 90000000,
+   "sha256": "7af6dcadf7e77c8075144d88a300de4df64720e8e63ef581a5981f31761a11d4"
+  },
+  {
+   "file": "FluxrExplains23_AirtelTNM_hq.mp4.part02",
+   "bytes": 90000000,
+   "sha256": "aaf20f8e6b410d0df22f98b5ae60e66ac960d6f011849dba881d30556283bf30"
+  },
+  {
+   "file": "FluxrExplains23_AirtelTNM_hq.mp4.part03",
+   "bytes": 90000000,
+   "sha256": "80d0c5a3b78758e2c36513af88cbe2da51ff6f519369fee97daad8216e88ced0"
+  },
+  {
+   "file": "FluxrExplains23_AirtelTNM_hq.mp4.part04",
+   "bytes": 90000000,
+   "sha256": "8e50ac3023d241655e551eda9ff0ceaf58b722a1342c5616f4d28352cb21d78c"
+  },
+  {
+   "file": "FluxrExplains23_AirtelTNM_hq.mp4.part05",
+   "bytes": 90000000,
+   "sha256": "d6d51d858d3b7cd972a6c77afdaa1ee94fcea6a8e199e64000841cc2135672c9"
+  },
+  {
+   "file": "FluxrExplains23_AirtelTNM_hq.mp4.part06",
+   "bytes": 90000000,
+   "sha256": "d6c0440a65f9b43c9e77fc158bb02f83abdcdc1a64379053bcb274fd695e7261"
+  },
+  {
+   "file": "FluxrExplains23_AirtelTNM_hq.mp4.part07",
+   "bytes": 90000000,
+   "sha256": "920857c8107d0a3cc335a901df5d6784418e66b2f15034ff7fe70d1f05791c8a"
+  },
+  {
+   "file": "FluxrExplains23_AirtelTNM_hq.mp4.part08",
+   "bytes": 90000000,
+   "sha256": "a91a22eb59b8e88d695b1fa7208429d6db7cbd5e956d7e95e4febbe04296d039"
+  },
+  {
+   "file": "FluxrExplains23_AirtelTNM_hq.mp4.part09",
+   "bytes": 90000000,
+   "sha256": "da899ec41d398e4441cdaffdc5094713e24a612c58081a77c3080f7bf4bc6e5a"
+  },
+  {
+   "file": "FluxrExplains23_AirtelTNM_hq.mp4.part10",
+   "bytes": 90000000,
+   "sha256": "1662395b007297a6f75bba6ca929e776a14b2aadb93ede745ca07607767a528e"
+  },
+  {
+   "file": "FluxrExplains23_AirtelTNM_hq.mp4.part11",
+   "bytes": 68591286,
+   "sha256": "0c696d61c9bf8f0ca34e717970d9dfa8c5d6be538919fbc617d0eac2980e0be4"
+  }
+ ],
+ "metricool_post_id": "494931028",
+ "brand": "7157206",
+ "dest": "youtube",
+ "uploaded": false
+}
