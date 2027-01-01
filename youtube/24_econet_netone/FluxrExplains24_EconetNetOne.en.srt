@@ -1,0 +1,647 @@
+1
+00:00:00,250 --> 00:00:02,570
+Johannesburg, Saturday morning.
+
+2
+00:00:02,890 --> 00:00:06,290
+Rufaro is about to send
+airtime home to Zimbabwe.
+
+3
+00:00:06,570 --> 00:00:09,130
+Her sister in Harare is on Econet.
+
+4
+00:00:09,370 --> 00:00:12,090
+Her father in Mutare is on NetOne.
+
+5
+00:00:12,410 --> 00:00:15,410
+And that makes her
+father a little unusual.
+
+6
+00:00:15,690 --> 00:00:21,250
+Because in Zimbabwe, about three out of
+every four active phone lines are on Econet.
+
+7
+00:00:21,530 --> 00:00:23,530
+NetOne has less than a quarter.
+
+8
+00:00:24,170 --> 00:00:27,450
+On mobile data, it's even more one-sided:
+
+9
+00:00:27,530 --> 00:00:30,330
+Econet carries about
+eighty-seven percent of it.
+
+10
+00:00:31,050 --> 00:00:32,610
+So here's the mystery.
+
+11
+00:00:32,890 --> 00:00:37,690
+If one network is that far ahead,
+why hasn't NetOne given up?
+
+12
+00:00:37,770 --> 00:00:40,730
+Why do airtime prices there keep changing?
+
+13
+00:00:40,810 --> 00:00:42,570
+And why, last month,
+
+14
+00:00:42,650 --> 00:00:47,770
+did the state announce a plan to
+build a new giant to take Econet on?
+
+15
+00:00:47,850 --> 00:00:50,650
+To solve it, we need three clues.
+
+16
+00:00:50,730 --> 00:00:53,770
+The first one is thirty years old.
+
+17
+00:00:54,750 --> 00:00:57,790
+Clue one: who got there first.
+
+18
+00:00:57,870 --> 00:01:01,150
+NetOne was Zimbabwe's
+first mobile network.
+
+19
+00:01:01,230 --> 00:01:06,110
+It belongs to the state, and last
+year it celebrated thirty years.
+
+20
+00:01:06,190 --> 00:01:10,030
+Econet came second, and it
+almost didn't come at all.
+
+21
+00:01:10,110 --> 00:01:15,230
+Its founder, Strive Masiyiwa, set the
+company up in nineteen ninety-three,
+
+22
+00:01:15,310 --> 00:01:19,630
+then spent years in a legal battle
+for the right to run a network.
+
+23
+00:01:19,710 --> 00:01:23,950
+Econet finally switched on in
+July, nineteen ninety-eight.
+
+24
+00:01:24,030 --> 00:01:26,750
+There's a third network too: Telecel.
+
+25
+00:01:27,070 --> 00:01:30,190
+Today it has less than
+two percent of the market,
+
+26
+00:01:30,270 --> 00:01:35,070
+and since October twenty twenty-five,
+it has been in corporate rescue.
+
+27
+00:01:35,150 --> 00:01:37,710
+So NetOne had the head start.
+
+28
+00:01:37,790 --> 00:01:42,270
+How did the late arrival end up
+with three phones in every four?
+
+29
+00:01:43,250 --> 00:01:46,130
+Clue two: count the towers.
+
+30
+00:01:46,210 --> 00:01:50,490
+At the end of twenty twenty-five,
+Zimbabwe's regulator, Potraz,
+
+31
+00:01:50,530 --> 00:01:53,650
+counted the base stations
+each network runs.
+
+32
+00:01:53,730 --> 00:01:56,930
+Econet: about seven thousand one hundred.
+
+33
+00:01:57,010 --> 00:02:00,210
+NetOne: about four thousand eight hundred.
+
+34
+00:02:00,370 --> 00:02:03,010
+Telecel: about eleven hundred.
+
+35
+00:02:03,090 --> 00:02:07,690
+Econet alone had more sites than
+its two rivals put together.
+
+36
+00:02:07,730 --> 00:02:11,010
+On five G, the gap is even wider:
+
+37
+00:02:11,130 --> 00:02:15,290
+three hundred and forty sites for
+Econet, twenty-six for NetOne,
+
+38
+00:02:15,330 --> 00:02:17,490
+and none for Telecel.
+
+39
+00:02:17,570 --> 00:02:20,210
+More towers mean better coverage.
+
+40
+00:02:20,290 --> 00:02:22,850
+Better coverage pulls in more customers.
+
+41
+00:02:22,970 --> 00:02:26,890
+More customers bring more
+money, to build more towers.
+
+42
+00:02:26,930 --> 00:02:31,063
+It's a loop, and Econet has
+been running it for years.
+
+43
+00:02:31,117 --> 00:02:34,650
+That's why the middle of twenty
+twenty-six looks like this.
+
+44
+00:02:34,690 --> 00:02:38,010
+Out of seventeen point
+two million active lines,
+
+45
+00:02:38,050 --> 00:02:40,850
+Econet has twelve point eight million.
+
+46
+00:02:40,930 --> 00:02:43,570
+NetOne has four point one million.
+
+47
+00:02:43,730 --> 00:02:46,690
+Telecel, about three hundred thousand.
+
+48
+00:02:46,770 --> 00:02:49,610
+But customers are only half the story.
+
+49
+00:02:49,650 --> 00:02:52,090
+The other half is the price.
+
+50
+00:02:52,130 --> 00:02:56,210
+And in Zimbabwe, the price
+is where things get strange.
+
+51
+00:02:57,056 --> 00:03:00,496
+Clue three: the price tag that moves.
+
+52
+00:03:00,816 --> 00:03:06,736
+In Zimbabwe, you can pay for airtime in
+US dollars, or in the local currency.
+
+53
+00:03:06,816 --> 00:03:11,536
+Since April twenty twenty-four,
+that local currency has been the ZiG,
+
+54
+00:03:11,616 --> 00:03:13,576
+short for Zimbabwe Gold.
+
+55
+00:03:13,936 --> 00:03:18,656
+Here's the catch. A network can't
+change its prices whenever it likes.
+
+56
+00:03:19,136 --> 00:03:21,936
+Tariff changes need the
+regulator's approval.
+
+57
+00:03:22,576 --> 00:03:26,976
+So when the ZiG loses value,
+the network's costs go up,
+
+58
+00:03:27,056 --> 00:03:30,816
+but its local prices wait
+for Potraz to say yes.
+
+59
+00:03:31,216 --> 00:03:33,296
+In September twenty twenty-four,
+
+60
+00:03:33,336 --> 00:03:38,416
+the ZiG lost about forty-three
+percent of its value in a single day.
+
+61
+00:03:38,496 --> 00:03:42,496
+The next month, Potraz
+approved new local tariffs.
+
+62
+00:03:42,656 --> 00:03:47,056
+Then, in May twenty twenty-five,
+it approved another increase,
+
+63
+00:03:47,176 --> 00:03:49,296
+this time on promotional bundles,
+
+64
+00:03:49,376 --> 00:03:53,856
+as costs kept rising and the
+local currency kept weakening.
+
+65
+00:03:53,936 --> 00:03:59,536
+So when people say airtime prices in
+Zimbabwe keep changing, this is why:
+
+66
+00:03:59,616 --> 00:04:05,056
+a currency that moves, and prices
+that can only follow it in steps.
+
+67
+00:04:05,136 --> 00:04:07,616
+And here's a detail most people miss.
+
+68
+00:04:07,936 --> 00:04:10,656
+Voice calls are no longer
+where the money is.
+
+69
+00:04:11,136 --> 00:04:14,176
+Which means the real
+fight is somewhere else.
+
+70
+00:04:15,056 --> 00:04:19,776
+So with the odds this stacked,
+what is the state's plan to fight back?
+
+71
+00:04:20,096 --> 00:04:23,136
+We'll get to that, right
+after a quick word from us.
+
+72
+00:04:24,196 --> 00:04:26,356
+In South Africa, like Rufaro?
+
+73
+00:04:26,596 --> 00:04:27,956
+Got a voucher in your hand?
+
+74
+00:04:28,196 --> 00:04:31,636
+A 1Voucher, OTT Voucher, Blu Voucher,
+
+75
+00:04:31,956 --> 00:04:36,076
+FNB Voucher or 4ALL Voucher,
+from your local store.
+
+76
+00:04:36,356 --> 00:04:39,316
+With Fluxr, there are two ways to use it.
+
+77
+00:04:39,396 --> 00:04:43,396
+One: on any phone,
+dial star one three zero,
+
+78
+00:04:43,556 --> 00:04:48,756
+star three one zero two six,
+star, your voucher PIN, hash.
+
+79
+00:04:48,876 --> 00:04:53,076
+Follow the menu and type their number,
+starting with two six three.
+
+80
+00:04:53,156 --> 00:04:56,596
+It works on Econet, NetOne and Telecel.
+
+81
+00:04:56,676 --> 00:04:59,236
+No app and no data needed.
+
+82
+00:04:59,396 --> 00:05:01,956
+Two: redeem it in the Fluxr app.
+
+83
+00:05:02,036 --> 00:05:03,716
+It lands in your wallet.
+
+84
+00:05:03,796 --> 00:05:09,556
+Then buy airtime and data, here or back
+home, pay for electricity and bills,
+
+85
+00:05:09,676 --> 00:05:12,756
+or tap Call Home to call Zimbabwe.
+
+86
+00:05:12,836 --> 00:05:17,636
+Search Fluxr, F, L, U,
+X, R, on Google Play.
+
+87
+00:05:17,716 --> 00:05:19,676
+Now, back to the mystery.
+
+88
+00:05:20,856 --> 00:05:21,856
+Follow the money.
+
+89
+00:05:22,616 --> 00:05:27,896
+Data is now almost half of everything
+Zimbabwe's mobile networks earn:
+
+90
+00:05:27,976 --> 00:05:32,656
+forty-nine percent in the second quarter
+of twenty twenty-six, says Potraz.
+
+91
+00:05:32,936 --> 00:05:36,936
+And Econet carries about
+eighty-seven percent of that data.
+
+92
+00:05:37,096 --> 00:05:39,336
+NetOne, about thirteen.
+
+93
+00:05:39,416 --> 00:05:44,216
+That's how Econet's revenue crossed one
+billion US dollars in its latest financial
+
+94
+00:05:44,296 --> 00:05:49,056
+year, with a profit of two hundred
+and twenty-nine million dollars.
+
+95
+00:05:49,096 --> 00:05:52,976
+In March twenty twenty-six,
+it left the local stock exchange,
+
+96
+00:05:53,016 --> 00:05:54,936
+after its shareholders voted to go
+
+97
+00:05:55,536 --> 00:05:58,296
+private. NetOne isn't
+standing still, though.
+
+98
+00:05:58,376 --> 00:05:59,656
+In the second quarter,
+
+99
+00:05:59,736 --> 00:06:03,576
+it carried almost ten percent
+more data than in the first,
+
+100
+00:06:03,616 --> 00:06:09,096
+and its share of subscribers rose by half
+a point, to almost twenty-four percent.
+
+101
+00:06:09,176 --> 00:06:11,576
+Both networks have a wallet too.
+
+102
+00:06:11,656 --> 00:06:14,136
+EcoCash started at Econet.
+
+103
+00:06:14,216 --> 00:06:18,296
+NetOne's answer, OneMoney,
+launched in twenty seventeen,
+
+104
+00:06:18,376 --> 00:06:21,496
+and it's run by NetOne Financial Services.
+
+105
+00:06:21,576 --> 00:06:27,096
+At Fluxr, a question we hear from Zimbabwe
+senders is: does it work on NetOne?
+
+106
+00:06:27,336 --> 00:06:30,856
+Yes. Econet, NetOne and Telecel.
+
+107
+00:06:30,936 --> 00:06:34,136
+Because families like
+Rufaro's are on all of them.
+
+108
+00:06:34,919 --> 00:06:40,279
+So, back to the big question:
+what is the plan to fight back?
+
+109
+00:06:40,359 --> 00:06:44,359
+On the third of December, the head
+of the Mutapa Investment Fund,
+
+110
+00:06:44,439 --> 00:06:47,799
+Zimbabwe's state investment
+fund, set it out.
+
+111
+00:06:47,879 --> 00:06:53,719
+Four state-owned companies, NetOne,
+Telecel, TelOne and Powertel,
+
+112
+00:06:53,799 --> 00:06:59,079
+would be reorganised into three
+pillars: mobile networks, broadband,
+
+113
+00:06:59,159 --> 00:07:01,119
+and one called Infocom.
+
+114
+00:07:01,399 --> 00:07:04,919
+His point: stop paying for many licences,
+
+115
+00:07:04,999 --> 00:07:07,879
+and stop building separate
+towers side by side.
+
+116
+00:07:08,359 --> 00:07:13,799
+In his words: "You cannot have a base
+station for TelOne, NetOne, Telecel.
+
+117
+00:07:13,879 --> 00:07:17,719
+No, these come together."
+Together, he said,
+
+118
+00:07:17,799 --> 00:07:21,399
+the state's companies hold about
+twenty-four percent of the market,
+
+119
+00:07:21,479 --> 00:07:23,959
+against seventy-four for Econet.
+
+120
+00:07:24,039 --> 00:07:26,279
+No timetable has been given.
+
+121
+00:07:26,359 --> 00:07:31,159
+And analysts warn that putting companies
+together doesn't pay off their debts.
+
+122
+00:07:31,239 --> 00:07:35,959
+As one put it: consolidation
+is not recapitalisation.
+
+123
+00:07:36,979 --> 00:07:39,579
+So, the mystery, solved.
+
+124
+00:07:39,659 --> 00:07:44,486
+NetOne hasn't quit because it's the
+state's own network, it came first,
+
+125
+00:07:44,512 --> 00:07:47,819
+and it still connects
+about four million people.
+
+126
+00:07:47,899 --> 00:07:51,299
+Econet leads because it
+built more towers, sooner,
+
+127
+00:07:51,339 --> 00:07:55,019
+and turned data into the
+money to build even more.
+
+128
+00:07:55,099 --> 00:07:58,512
+And prices keep moving because
+the local currency moves,
+
+129
+00:07:58,566 --> 00:08:02,379
+and tariffs can only follow it
+with the regulator's approval.
+
+130
+00:08:02,419 --> 00:08:05,499
+Will a new state giant change the score?
+
+131
+00:08:05,699 --> 00:08:08,979
+Nobody knows yet. But for
+families like Rufaro's,
+
+132
+00:08:09,019 --> 00:08:13,712
+one SIM on Econet and one on
+NetOne, what matters is simple:
+
+133
+00:08:13,766 --> 00:08:16,019
+that the airtime arrives.
+
+134
+00:08:16,059 --> 00:08:20,979
+Rufaro taps send. In Mutare,
+her father's phone buzzes.
+
+135
+00:08:21,019 --> 00:08:23,819
+He smiles. In South Africa?
+
+136
+00:08:23,899 --> 00:08:27,659
+Send airtime and data home
+to Zimbabwe with Fluxr:
+
+137
+00:08:27,699 --> 00:08:32,899
+dial star one three zero,
+star three one zero two six, star,
+
+138
+00:08:32,939 --> 00:08:37,939
+your PIN, hash. Or use the
+Fluxr app, on Google Play.
+
+139
+00:08:37,979 --> 00:08:42,779
+Econet, NetOne or Telecel:
+which network is your family on?
+
+140
+00:08:42,859 --> 00:08:44,272
+Tell us in the comments.
+
+141
+00:08:44,326 --> 00:08:47,259
+And subscribe, so you
+don't miss the next story.
+
