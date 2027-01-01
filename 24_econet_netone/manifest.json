@@ -1,0 +1,76 @@
+{
+ "name": "FluxrExplains24_EconetNetOne_hq.mp4",
+ "bytes": 1107578772,
+ "sha256": "17a47e4b378b1282b90ae26c06e9d212b9e78dbda579475a491690b703ca5ec7",
+ "parts": [
+  {
+   "file": "FluxrExplains24_EconetNetOne_hq.mp4.part00",
+   "bytes": 90000000,
+   "sha256": "f4c2167247ae26ef51a172c43bd09da1eb9ae2952e2236c6721526b4c77420e2"
+  },
+  {
+   "file": "FluxrExplains24_EconetNetOne_hq.mp4.part01",
+   "bytes": 90000000,
+   "sha256": "d5bc8c295e7a22b9f0c18e294c089c7b051838aa2c3c529a457a16eb1a9c3974"
+  },
+  {
+   "file": "FluxrExplains24_EconetNetOne_hq.mp4.part02",
+   "bytes": 90000000,
+   "sha256": "b4b65543f13cf75ae111dd112d7987b83c2facaa7fc386d16d2dba902f45d2ae"
+  },
+  {
+   "file": "FluxrExplains24_EconetNetOne_hq.mp4.part03",
+   "bytes": 90000000,
+   "sha256": "570e401a2b40af61b5f36af3d3fdb5e69e5922c3681c1eaeb1a3222c12ef7e0f"
+  },
+  {
+   "file": "FluxrExplains24_EconetNetOne_hq.mp4.part04",
+   "bytes": 90000000,
+   "sha256": "2ddd0c467fc4d2e9b021513783fc01cad2addce9c1f1ccd7546d73f1e0f7ff10"
+  },
+  {
+   "file": "FluxrExplains24_EconetNetOne_hq.mp4.part05",
+   "bytes": 90000000,
+   "sha256": "921552715a503f021071d1191024d3e0d35fa437a6a1cf01cdc99cf3aed4bc2c"
+  },
+  {
+   "file": "FluxrExplains24_EconetNetOne_hq.mp4.part06",
+   "bytes": 90000000,
+   "sha256": "c86d883dc7efbde2232686450c2aaa962dedd354482f2ae3c7a997813e146c3d"
+  },
+  {
+   "file": "FluxrExplains24_EconetNetOne_hq.mp4.part07",
+   "bytes": 90000000,
+   "sha256": "ae37d746efb0e6115a8cdb7a2d6ffe8e2fcdbba9f74ebc89d36e19e0d89adf71"
+  },
+  {
+   "file": "FluxrExplains24_EconetNetOne_hq.mp4.part08",
+   "bytes": 90000000,
+   "sha256": "be4e46e3d2a9a6331c78c9efc22119f88cc0d2c27752fe5f559ca2cdab329510"
+  },
+  {
+   "file": "FluxrExplains24_EconetNetOne_hq.mp4.part09",
+   "bytes": 90000000,
+   "sha256": "6840f8524cf85f8ce294712488c878baf19635bb9c3ec991f592805e4b4d6058"
+  },
+  {
+   "file": "FluxrExplains24_EconetNetOne_hq.mp4.part10",
+   "bytes": 90000000,
+   "sha256": "98fdcdfcf37f8be18e0a9f07c4ce7a17e9904ce125797a713dd1fb0e91aa45df"
+  },
+  {
+   "file": "FluxrExplains24_EconetNetOne_hq.mp4.part11",
+   "bytes": 90000000,
+   "sha256": "73c63847c9aced1a193b35d4ace59328e59d3584ae6456ab160e4740531e1687"
+  },
+  {
+   "file": "FluxrExplains24_EconetNetOne_hq.mp4.part12",
+   "bytes": 27578772,
+   "sha256": "897886225e3f3eadd79b754fdf68d857be9128e5c7d09e83f1efd6d1fde38a5d"
+  }
+ ],
+ "metricool_post_id": "498504207",
+ "brand": "7157206",
+ "dest": "youtube",
+ "uploaded": false
+}
